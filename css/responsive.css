@@ -1,0 +1,5228 @@
+/******************************
+
+INDEX:
+
+******************************/
+
+body {
+    overflow: visible;
+    overflow-x: hidden;
+}
+
+@media (max-width: 1700px){
+	/*=== Footer ===*/ 
+	.footer-style-3{
+		margin: 0 30px;
+	}
+}
+
+@media (max-width: 1680px){
+	/*=== Homepage 07 ===*/
+	.portfolio-section-seven .juanit-portfolio-heading-wrapper .juanit-heading-subheading .juanit-title{
+		font-size: 40px;
+		line-height: 45px;
+	}
+	.portfolio-section-seven .juanit-portfolio-heading-wrapper{
+		padding: 40px;
+	}
+	.portfolio-section-seven .juanit-portfolio-btn{
+		bottom: 40px;
+	}
+}
+
+@media (max-width: 1600px){
+	/*=== Banner Slider ===*/ 
+	.juanit-slider-four .juanit-slider-content{
+		padding-left: 100px;
+	}
+	.twentytwenty-container img, 
+	.twentytwenty-container {
+        height: 560px !important;
+        object-fit: cover;
+    }
+	/*=== Our History ===*/ 
+	.juanit-element-timeline-style-1 .juanit-timeline-desc{
+		padding: 0 30px;
+	}
+	.juanit-element-timeline-style-1 .juanit-timeline-wrapper{
+		grid-gap: 140px;
+	}
+	/*=== Homepage 08 ===*/ 
+	.twenty20 .twentytwenty-container{
+		height: 280px !important;
+	}
+	/*=== Footer ===*/ 
+	.footer-style-3{
+		margin: 0 20px;
+	}
+}
+
+@media (max-width: 1500px){
+	/*=== Homepage 02 ===*/
+	.juanit-ihbox-style-7 .juanit-ihbox-box::before{
+		clip-path: unset;
+		border-radius: 30px;
+	}
+	.juanit-ihbox-style-7 .juanit-ihbox-btn .juanit-button-inner .juanit-button-wrapper::after{
+		background-color: var(--juanit-white-color);
+		color: var(--juanit-blackish-color);
+		z-index: 1;
+	}
+	.juanit-ihbox-style-7 .juanit-content-wrapper{
+		padding-right: 0;
+	}
+	.juanit-ihbox-style-7 .juanit-ihbox-btn{
+		position: absolute;
+		right: 5px;
+	}
+	/*=== Our History ===*/
+	.juanit-element-timeline-style-1 .juanit-timeline-desc{
+		padding: 0;
+	}
+	.juanit-element-timeline-style-1 .juanit-timeline-wrapper{
+		grid-gap: 120px;
+	}
+	/*=== Footer ===*/ 
+	.footer-style-3{
+		margin: 0 10px;
+	}
+}
+
+@media (max-width: 1400px){
+	/*=== Header ===*/ 
+	.header-style-1 .juanit-button-box {
+        display: none;
+    }
+	/*=== Banner Slider ===*/
+	.juanit-slider-five .juanit-slider-content{
+		width: 520px;
+		padding: 50px 33px 70px 50px;
+	}
+	.juanit-slider-five .juanit-title{
+		font-size: 57px;
+		line-height: 57px;
+	}
+	/*=== Homepage 04 ===*/ 
+	.service-four-swiper-arrow{
+		right: 0;
+	}
+	/*=== Homepage 05 ===*/ 
+	.testimonial-five-right-box .swiper-horizontal>.swiper-pagination-bullets{
+		top: 25%;
+	}
+	/*=== Homepage 07 ===*/
+	.about-seven-left-box{
+		padding-left: 18px;
+	}
+	.about-seven-left-box .fid-style-area{
+		left: 0;
+	}
+	.offer-area-bg{
+		margin: 0 30px;
+	}
+	/*=== Footer ===*/
+	.footer-style-3{
+		margin: 0;
+		border-radius: 30px 30px 0 0;
+	}
+}
+
+@media (max-width: 1370px){
+	.juaniinfotech-ele-fid-style-5 .juanit-fid-inner{
+		min-width: 200px;
+		font-size: 80px;
+		line-height: 80px;
+	}
+	.juaniinfotech-ele-fid-style-5 .juanit-fid-title{
+		margin-left: 15px;
+	}
+	.juaniinfotech-ele-fid-style-5 .juanit-fid-title br{
+		display: none;
+	}
+}
+
+@media (max-width: 1366px){
+	/*=== Section-Pending ===*/ 
+	.section-md{
+		padding-top: 90px;
+		padding-bottom: 70px;
+	}
+	/*=== Header ===*/
+	.header-style-3 .juanit-pre-header-wrapper .container,
+	.header-style-3 .juanit-main-header-area .container{
+		padding: 0 30px;
+	}
+	.header-style-3.site-header .juanit-contact-info li:not(:last-child){
+		padding: 0 30px 0 0;
+	}
+	.header-style-3 .site-navigation{
+		margin: 0 !important;
+	}
+	.header-style-7 .juanit-right-box>.juanit-header-button,
+	.header-style-8 .juanit-right-box>.juanit-header-button{
+		display: none;
+	}
+	.header-style-9.site-header .juanit-menuarea{
+		margin-left: 30px;
+	}
+	/*=== Banner Slider ===*/
+	.juanit-slider-three .juanit-slider-content{
+		width: 530px;
+		padding: 50px 40px 80px 50px;
+	}
+	.juanit-slider-three .juanit-title {
+		font-size: 57px;
+		line-height: 57px;
+	}
+	.juanit-slider-three .juanit-button-wrap .juanit-btn,
+	.juanit-slider-five .juanit-button-wrap .juanit-btn{
+		padding: 10px 25px;
+		font-size: 13px;
+	}
+	.juanit-slider-nine .juanit-slider-item{
+		height: 900px;
+	}
+	/*=== Homepage-01 ===*/ 
+	.about-one-rightbox{
+		padding: 30px 0px 0px 30px;
+	}
+	.juanit-service-style-2 .juanit-service-title{
+		font-size: 24px;
+		line-height: 30px
+	}
+	.juanit-service-style-2 .juanit-content-box{
+		left: 30px;
+	}
+	.portfolio-one .container{
+		padding: 0 30px;
+	}
+	.pricing-one-bg .juaniinfotech-ele-ptable-style-1{
+		padding-left: 15px;
+	}
+	.pricing-one-rightbox{
+		padding: 100px 0px 30px 50px;
+	}
+	.testimonial-one .juanit-testimonialbox-left{
+		padding: 80px 0 0 30px;
+	}
+	.testimonial-one .juanit-testimonialbox-left:before{
+		left: 30px;
+        top: 0;
+        font-size: 180px;
+        line-height: 180px;
+	}
+	.juanit-testimonial-style-1 .juanit-box-content-wrap{
+		padding: 40px 30px;
+	}
+	.juanit-testimonial-style-1 .juanit-featured-wrapper img{
+		width: 50px;
+		height: 50px;
+		top: -10px;
+		position: relative;
+	}
+	.testimonial-one .ihbox-style-area{
+		left: 25%;
+	}
+	.testimonial-one .swiper-button-next, 
+	.testimonial-one .swiper-button-prev{
+		right: 4%;
+	}
+	.testimonial-one .swiper-button-prev{
+		right: 10%;
+	}
+	/*=== Homepage-02 ===*/ 
+	.juanit-ihbox-style-7 .juanit-ihbox-box{
+		padding: 40px 15px;
+	}
+	.juanit-ihbox-style-7 .juanit-ihbox-icon-wrapper,
+	.juanit-ihbox-style-7 .juanit-ihbox-svg-wrapper{
+		font-size: 38px;
+		line-height: 28px;
+		height: 70px;
+		width: 70px;
+	}
+	.juanit-ihbox-style-7 .juanit-element-title{
+		font-size: 22px;
+		line-height: 24px;
+	}
+	.about-two-leftbox{
+		margin-left: 18px;
+	}
+	.about-two-content {
+    	padding: 0 18px 0 30px;
+	}
+	.accordion-two-area {
+		padding: 0 140px 0 18px;
+	}
+	.portfolio-two{
+		padding-left: 30px;
+		padding-right: 30px;
+	}
+	/*=== Homepage-03 ===*/ 
+	.service-three .juanit-servicebox-left{
+		padding: 0 0 0 15px;
+	}
+	.service-three .juanit-servicebox-right{
+		padding-left: 30px;
+	}
+	.juanit-service-style-3 .juanit-featured-wrapper{
+		clip-path:unset;
+		border-radius: 30px
+	}
+	.juanit-service-style-3.juanit-ele-service .juanit-service-btn{
+		right: 10px !important;
+		bottom: 10px !important;
+		z-index: 1;
+	}
+	.juanit-service-style-3 .juanit-service-title{
+		font-size: 24px;
+		line-height: 30px
+	}
+	.juanit-service-style-3 .juanit-content-box{
+		left: 30px
+	}
+	.juanit-service-highlight h2{
+		font-size: 100px;
+		left: 0px;
+	}
+	.tab-sec-one .juanit-tab{
+		padding-left: 15px;
+	}
+	.before-after-left-area{
+		padding: 80px 30px 80px 30px;
+	}
+	.about-us-three-content {
+		padding: 70px 30px 0px 15px;
+	}
+	.testimonial-three-main{
+		padding: 80px 30px 80px 30px;
+	}
+	.testimonial-three-main .juanit-heading-subheading:before{
+		right: 0;
+        top: -30px;
+        font-size: 110px;
+        line-height: 110px;
+	}
+	/*=== Homepage 04 ===*/
+	.about-four-center-area{
+		padding: 30px 30px 0px 30px;
+	}
+	.juanit-service-style-4 .juanit-service-title{
+		font-size: 24px;
+		line-height: 30px
+	}
+	.juanit-service-style-4 .juanit-content-box{
+		left: 30px;
+	}
+	.juanit-element-static-box-style-2 .swiper-static-slide-nav{
+		padding: 0 30px;
+	}
+	.juanit-ihbox-style-17 .juanit-ihbox-box{
+		padding: 40px 28px 80px;
+	}
+	.testimonial-four-box{
+		padding: 120px 100px 0px 30px;
+	}
+	.testimonial-four-box .testimonial-four-bg{
+		left: 30px;
+	}
+	.juanit-iconbox-20-new .juanit-ihbox-style-20 .juanit-ihbox-headingicon::before{
+		right: 83%;
+	}
+	.testimonial-four-spacing{
+		padding-left: 75px;
+	}
+	.juanit-testimonial-style-4 .juaniinfotech-post-item{
+		padding: 120px 50px;
+	}
+	.testimonial-four-rightbox{
+		padding: 120px 30px 0px 100px;
+	}
+	/*=== Homepage 05 ===*/
+	.service-section-five .container{
+		padding-left: 30px;
+		padding-right: 0;
+	}
+	.about-five-rightbox{
+		padding: 80px 30px 80px 30px;
+	}
+	.about-five-content {
+		padding: 0 30px;
+	}
+	.juanit-element-portfolio-style-4 .juanit-titlebox-wrap{
+		padding: 30px;
+	}
+	.juanit-element-static-box-style-1 .container{
+		padding: 0 30px;
+	}
+	.pricing-five-bg .container{
+		padding: 0 30px;
+	}
+	.pricing-five-head-area{
+		padding-right: 25px;
+	}
+	.testimonial-section-five{
+		padding: 0 20px;
+	}
+	.testimonial-five-left-box{
+		margin-right: 0;
+	}
+	.testimonial-five-right-box{
+		padding: 100px 55px 100px 30px;
+	}
+	.testimonial-five-slider{
+		padding: 0;
+	}
+	.testimonial-five-slider .juanit-header-area:before{
+		right: 0;
+        top: -30px;
+        font-size: 110px;
+        line-height: 110px;
+	}
+	.juanit-testimonial-style-5 .juaniinfotech-post-item{
+		padding: 0 10px 0 0;
+	}
+	.testimonial-five-right-box .swiper-horizontal>.swiper-pagination-bullets{
+		margin-left: -15px;
+	}
+	/*=== Homepage 06 ===*/
+	.about-six-col-1{
+		padding-left: 18px;
+	}
+	.about-six-img{
+		padding: 0 30px 0 15px;
+	}
+	.about-six-col-3{
+		padding: 0 15px 0 25px;
+	}
+	.ihbox-six-left-area {
+		padding: 100px 35px 0px 15px;
+	}
+	.testimonial-six-bg{
+		margin: 0 30px;
+		padding: 120px 15px 120px 0;
+	}
+	.testimonial-six-bg .swiper-slider{
+		margin-left: 55px;
+	}
+	.pricing-six-rightbox{
+		padding: 50px 30px 0px 30px;
+	}
+	/*=== Homepage 07 ===*/
+	.about-seven-right-box{
+		padding: 30px 18px 0px 30px;
+	}
+	.service-section-seven .clock-img{
+		left: 15px;
+	}
+	.service-section-seven .frame-img{
+		right: 15px;
+	}
+	.juanit-tab.style-2 .juanit-column-inner{
+		padding: 25px;
+	}
+	.juanit-tab.style-2 .juanit-tab-inner-content{
+		padding: 50px 120px 50px 30px;
+	}
+	.testimonial-seven-bg{
+		padding: 100px 15px 100px 15px;
+	}
+	.about-us-section-seven{
+		padding: 0 30px;
+	}
+	.about-us-section-seven .about-us-left-box,
+	.about-us-section-seven .about-us-center-box,
+	.about-us-section-seven .about-us-right-box{
+		padding: 50px 40px 80px 40px;
+	}
+	.about-us-section-seven .juanit-btn-style-text{
+		right: 55px;
+	}
+	.juanit-client-style-2-new>.container{
+		padding: 0 30px;
+	}
+	/*=== Homepage 08 ===*/
+	.accordion-eight-left-box{
+		padding: 0px 18px 0px 18px;
+	}
+	.accordion-eight-area{
+		padding: 0 18px;
+	}
+	.ihbox-eight-slider-box{
+		padding: 60px;
+	}
+	.about-eight-left-box .frame-img{
+		left: -15px;
+	}
+	.about-eight-right-box{
+		padding: 70px 30px 0px 50px;
+	}
+	.about-eight-right-box .clock-img{
+		right: 0;
+	}
+	.about-eight-ihbox-style{
+		margin-top: -70px;
+	}
+	.portfolio-section-eight{
+		padding: 100px 30px 100px 30px;
+	}
+	.before-after-section-eight{
+		padding: 80px 0px 100px 0px;
+	}
+	.before-after-eight-left-box,
+	.before-after-eight-left-top{
+		padding-left: 50px;
+	}
+	.before-after-eight-right-box{
+		padding: 0 18px 0 50px;
+	}
+	.juanit-testimonial-style-9 .juanit-box-content-wrap{
+		padding: 40px 30px;
+	}
+	.juanit-element-testimonial-style-9 .container{
+		padding: 0 30px;
+	}
+	.client-sec-eight .client-style-area{
+		padding: 0 30px;
+	}
+	.client-sec-eight .fid-style-area{
+		padding: 60px;
+	}
+	/*=== Homepage 09 ===*/
+	.about-section-nine{
+		padding: 100px 0 40px 0;
+	}
+	.about-section-nine .container{
+		padding: 0 25px;
+	}
+	.service-section-nine .container{
+		padding: 0 30px;
+	}
+	.service-nine-left-box{
+		padding: 100px 30px 150px 0;
+	}
+	.service-nine-left-box .ihbox-style-18-area{
+		right: -57px;
+	}
+	.juanit-service-style-7 .juanit-service-title{
+		font-size: 24px;
+		line-height: 30px
+	}
+	.juanit-service-style-7 .juanit-content-box{
+		left: 30px;
+	}
+	.juanit-element-static-box-style-4 .container{
+		padding: 0 35px;
+	}
+	.juanit-element-static-box-style-4 .swiper-static-slide-nav{
+		padding: 50px 0 0 40px;
+	}
+	.juanit-element-static-box-style-4 .juanit-static-title-desc-inner{
+		left: 50px;
+		top: 150px;
+	}
+	.fid-section-nine{
+		padding: 0 18px 80px 18px;
+	}
+	.about-us-nine-bg{
+		padding: 100px 30px 100px 30px;
+		margin: 0 30px;
+	}
+	.about-us-nine-bg .about-us-content{
+		padding: 60px 60px 60px 60px;
+	}
+	.testimonial-section-nine .container{
+		padding: 0 30px !important;
+	}
+	/*=== About Us ===*/
+	.about-us .process-section-two{
+		padding-top: 100px;
+	}
+	/*=== Team Single Detail ===*/
+	.juanit-team-single-info{
+		padding: 0 15px;
+	}
+	/*=== Service Details ===*/
+	.service-details .fid-style-rea .juaniinfotech-ele-fid-style-3{
+		padding: 0;
+	}
+	/*=== Portfolio Grid No Gap ===*/
+	.pf-grid-no-gap .container-fluid{
+		padding: 0 15px !important;
+	}	
+	/*=== Portfolio Detail ===*/
+	.portfolio-single .juanit-featured-img-wrapper{
+		padding-bottom: 60px;
+	}
+	.portfolio-single .ihbox-style-15-area{
+		margin: 40px 30px 0px 45px;
+	}
+	.portfolio-single .ihbox-style-area .juanit-ihbox-style-14{
+		padding: 40px 30px 30px 30px;
+		display: flex;
+		justify-content: center;
+	}
+	/*=== Contact Us ===*/
+	.iframe-area{
+		padding: 0 15px;
+	}
+}
+
+@media (max-width: 1280px){
+	/*=== Banner Slider ===*/
+	.juanit-slider-two .juanit-slider-bg{
+		background-position: left;
+	}
+	.juanit-slider-two .juanit-slider-item{
+		padding: 280px 0 200px 0;
+	}
+	.juanit-slider-two .juanit-sub-title{
+		font-size: 54px;
+		line-height: 63px;
+	}
+	.juanit-slider-two .juanit-title{
+		font-size: 165px;
+		line-height: 165px;
+	}
+	.juanit-slider-two .juanit-desc{
+		font-size: 16px;
+		line-height: 32px;
+	}
+	.juanit-slider-three .juanit-slider-item{
+		height: 700px;
+	}
+	.juanit-slider-three .juanit-slider-content{
+		width: 500px;
+	}
+	.juanit-slider-three .juanit-title{
+		font-size: 54px;
+		line-height: 54px;
+	}
+	.juanit-slider-four .juanit-slider-item{
+		height: 650px;
+	}
+	.juanit-slider-four .juanit-sub-title{
+		font-size: 16px;
+		line-height: 23px;
+	}
+	.juanit-slider-four .juanit-title{
+		font-size: 108px;
+		line-height: 108px;
+		margin-bottom: 0;
+	}
+	.juanit-slider-four .juanit-slider-content .juanit-desc{
+		font-size: 22px;
+		line-height: 27px;
+	}
+	.juanit-slider-five .juanit-slider-content{
+		width: 485px;
+	}
+	.juanit-slider-five .juanit-title {
+        font-size: 53px;
+        line-height: 53px;
+    }
+	.juanit-slider-five .juanit-slider-content .juanit-desc{
+		font-size: 16px;
+	}
+	.juanit-slider-six .juanit-slider-item{
+		padding: 225px 0 250px 0;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-sub-title{
+		font-size: 18px;
+		line-height: 27px;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title{
+		font-size: 126px;
+		line-height: 126px;
+	}
+	.juanit-slider-seven .juanit-slider-item{
+		height: 750px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-title{
+		font-size: 72px;
+		line-height: 72px;
+	}
+	.juanit-slider-eight .juanit-slider-item{
+		height: 765px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-sub-title{
+		font-size: 16px;
+		line-height: 27px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title{
+		font-size: 126px;
+		line-height: 126px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title-small{
+		font-size: 63px;
+		line-height: 63px;
+	}
+	.juanit-slider-nine .juanit-slider-item{
+		height: 850px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-title{
+		font-size: 90px;
+		line-height: 90px;
+	}
+	/*=== Homepage 07 ===*/
+	.service-five-right-col{
+		padding-left: 0;
+	}
+	/*=== Our History ===*/
+	.juanit-element-timeline-style-1 .juanit-timeline-title{
+		padding: 0 15px;
+	}
+}
+
+@media (max-width: 1250px){
+	/*=== Homepage 06 ===*/
+	.juanit-team-style-2 .juanit-team-btn{
+		bottom: 6px;
+		right: 6px;
+	}
+	.juanit-team-style-2 .juanit-team-social-links li a,
+	.juanit-team-style-2 .juanit-team-btn .juanit-team-text{
+		width: 40px;
+		height: 40px;
+		font-size: 14px;
+		line-height: 40px;
+	}
+	.juanit-team-style-2 .juanit-team-btn .juanit-team-social-links li{
+		padding: 0px !important;
+	}
+	.juanit-team-style-2 .juanit-team-btn:hover .juaniinfotech-box-social-links{
+		transform: translateY(0px);
+		padding: 1px;
+	}
+	/*=== Our Team ===*/
+	.juanit-team-style-1 .juanit-featured-wrapper{
+		clip-path: unset;
+	}
+	.juanit-team-style-1 .juanit-team-btn{
+		bottom: 6px;
+		right: 6px;
+	}
+	.juanit-team-style-1 .juanit-team-social-links li a,
+	.juanit-team-style-1 .juanit-team-btn .juanit-team-text{
+		width: 40px;
+		height: 40px;
+		font-size: 14px;
+		line-height: 40px;
+	}
+	.juanit-team-style-1 .juanit-team-btn .juanit-team-social-links li{
+		padding: 0px !important;
+	}
+	.juanit-team-style-1 .juanit-team-btn:hover .juaniinfotech-box-social-links{
+		transform: translateY(0px);
+		padding: 1px;
+	}
+}
+
+@media(max-width: 1200px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: none;
+    }
+	.container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+		padding-right: calc(var(--bs-gutter-x) * .8);
+		padding-left: calc(var(--bs-gutter-x) * .8);
+	} 
+	.sticky-header{
+		position: relative  !important;
+	}
+    /** Main menu resoposive **/
+	.juanit-menu-wrap {
+		background-color: #fff;
+		position: fixed;
+		top: 0;
+		right: -400px;
+		z-index: 1000;
+		width: 300px;
+		height: 100%;
+		padding: 0;
+		display: block;
+		transition: all 900ms ease;
+		-moz-transition: all 900ms ease;
+		-webkit-transition: all 900ms ease;
+		-ms-transition: all 900ms ease;
+		-o-transition: all 900ms ease;
+		-webkit-transform: translateX(400px);
+		-ms-transform: translateX(400px);
+		transform: translateX(400px);
+		opacity: 0;
+	}
+	.active .juanit-menu-wrap{
+		right: 0px;
+		visibility: visible;
+		opacity: 1;
+		overflow-y: scroll;
+		-webkit-transform: translateX(0);
+		-ms-transform: translateX(0);
+		transform: translateX(0);
+		-webkit-transition-delay: 600ms;
+		-moz-transition-delay: 600ms;
+		-ms-transition-delay: 600ms;
+		-o-transition-delay: 600ms;
+		transition-delay: 600ms;
+		opacity: 1;
+	}
+	.juanit-mobile-menu-bg {
+		position: fixed;
+		right: 0;
+		top: 0;
+		width: 0%;
+		height: 100%;
+		display: block;
+		z-index: 99;
+		background: rgba(0,0,0,.9);
+		-webkit-transform: translateX(101%);
+		-ms-transform: translateX(101%);
+		transform: translateX(101%);
+		transition: all 900ms ease;
+		-moz-transition: all 900ms ease;
+		-webkit-transition: all 900ms ease;
+		-ms-transition: all 900ms ease;
+		-o-transition: all 900ms ease;
+		-webkit-transition-delay: 300ms;
+		-moz-transition-delay: 300ms;
+		-ms-transition-delay: 300ms;
+		-o-transition-delay: 300ms;
+		transition-delay: 300ms;
+	}
+	.active .juanit-mobile-menu-bg {
+		opacity: 1;
+		width: 100%;
+		visibility: visible;
+		transition: all 900ms ease;
+		-moz-transition: all 900ms ease;
+		-webkit-transition: all 900ms ease;
+		-ms-transition: all 900ms ease;
+		-o-transition: all 900ms ease;
+		-webkit-transform: translateX(0%);
+		-ms-transform: translateX(0%);
+		transform: translateX(0%);
+	}
+	.closepanel {
+		position: absolute;
+		z-index: 99;
+		right: 20px;
+		margin-left: -20px;
+		top: 30px;
+		display: block;
+		width: 30px;
+		height: 30px;
+		line-height: 30px;
+		border-radius: 50%;
+		text-align: center;
+		cursor: pointer;
+		font-size: 25px;
+		color: #000;
+		border: 0;
+		-webkit-transition: all 300ms ease;
+		transition: all 300ms ease;
+	}
+    .navbar-toggler { 
+		display: block !important;
+		position: absolute;
+		right: 0px;
+		top: 50%;
+		-webkit-transform: translateY(-50%);
+		-ms-transform: translateY(-50%);
+		transform: translateY(-50%);
+		background-color: transparent;
+		padding: 0;
+		font-size: 35px;
+		line-height: 35px;
+		color: var(--juanit-white-color);
+		width: 40px;
+		z-index: 1;
+	}
+    .navbar-toggler:hover, 
+	.navbar-toggler:focus { 
+		outline: none; 
+	}
+    .main-menu .navbar-collapse {
+		position: absolute;
+		width: 100%; left: 0;
+		background-color: #fff;
+		z-index: 99;
+		top: 82px; 
+	}
+    .main-menu .navigation > li {
+		float: none; 
+		border-bottom: 1px solid rgba(0, 0, 0, 0.10); 
+	}
+    .site-header .site-navigation ul.navigation > li > a {
+		height: auto!important; 
+		line-height: 24px !important; 
+		padding: 15px 25px; 
+		display: inline-block;
+		margin: 0;	
+		color: #000;
+	}
+	.main-menu .navigation > li > ul a{
+		color: #000;
+		padding: 15px 25px;
+		height: auto;
+		display: inline-block;
+	}
+    .main-menu .navigation > li > ul,
+	.main-menu .navigation > li > ul > li > ul {
+		border: none; 
+		box-shadow: inherit !important; 
+		width: 100%;
+		display: none; 
+		position: inherit; 
+		-webkit-transform: translateY(0); 
+		-moz-transform: translateY(0); 
+		-ms-transform: translateY(0); 
+		-o-transform: translateY(0); 
+		transform: translateY(0); 
+	}
+    .main-menu .navigation > li > ul > li > ul { 
+		left: 0; 
+		top: 100%; 
+	}
+    .main-menu .navigation > li.dropdown > ul.open, 
+	.main-menu .navigation > li.dropdown > ul.open li.dropdown > ul.open {
+		display: block; 
+		opacity: 1; 
+		visibility: visible; 
+		padding-left: 1em;
+	}
+	.main-menu .navigation > li > ul li,
+	.main-menu .navigation > li > ul li a{
+		border: none;
+	}
+    .menu-right-box { 
+		position: relative; 
+		right: 30px; 
+		top: 10px; 
+	}
+	.site-header .righticon {
+		display: block;
+		position: absolute;
+		right: 25px;
+		top: 15px;
+		cursor: pointer;
+		color: rgba(0, 0, 0, 0.80);
+	}
+    .site-header .menu-right-box { 
+		display: none !important; 
+	}
+    .main-menu ul > li.dropdown > a:after{
+		display: none;
+	}
+	.site-header .righticon i{
+		font-size: 14px;
+	}
+	.juanit-pre-header-wrapper,
+	.juanit-slider-social,
+	.juanit-nav-menu-toggle,
+	.site-header .juanit-button-box{
+		display: none;
+	}
+	.site-header .juanit-header-content{
+		position: relative;
+	}
+	ul.navigation.clearfix{
+		padding: 90px 0;
+	}
+	.site-header .juanit-social-links,
+	.header-style-1	.juanit-right-box .juanit-button-box-second{
+		display: none;
+	}
+	.site-header .site-header-menu > .container{
+		padding: 0 30px;
+	}
+	.site-header .juanit-header-search-btn{
+		margin-right: 40px;
+	}
+	.juanit-search-overlay .juanit-search-outer{
+		position: absolute;
+        left: 50px;
+        right: 50px;
+	}
+	.header-style-1 .juanit-main-header-area .container-fluid{
+		padding: 0 30px 0 0;
+	}
+	.header-style-1 .site-branding .juanit-top-right-corner{
+		top: -6px;
+	}
+	.header-style-1 .site-branding .juanit-bottom-left-corner{
+		left: -10px;
+	}
+	.site-header .juanit-header-search-btn a{
+		width: 45px;
+		height: 45px;
+		line-height: 45px;
+	}
+	.header-style-2 .juanit-main-header-area .container{
+		padding: 0;
+	}
+	.header-style-2 .juanit-header-content{
+		padding: 0 30px;
+	}
+	.header-style-2 .juanit-button-box-second,
+	.header-style-3 .juanit-button-box-second,
+	.header-style-5 .juanit-button-box-second,
+	.header-style-6 .juanit-button-box-second{
+        display: none;
+    }
+	.header-style-2 .navbar-toggler{
+		right: 30px;
+		color: var(--juanit-blackish-color);
+	}
+	.header-style-3 .navbar-toggler{
+		color: var(--juanit-blackish-color);
+	}
+	.header-style-4 .juanit-main-header-area>.container{
+		padding: 0 30px;
+	}
+	.header-style-4 .juanit-right-box .juanit-button-box-second,
+	.header-style-7 .juanit-right-box .juanit-button-box-second,
+	.header-style-8 .juanit-right-box .juanit-button-box-second,
+	.header-style-9 .juanit-right-box .juanit-button-box-second{
+		display: none;
+	}
+	.header-style-4 .navbar-toggler{
+		color: var(--juanit-blackish-color);
+	}
+	.header-style-5 .juanit-main-header-area{
+		background-color: var(--juanit-white-color);
+	}
+	.header-style-5 .juanit-main-header-area .container-fluid,
+	.header-style-6 .juanit-main-header-area .container-fluid,
+	.header-style-9 .juanit-main-header-area .container-fluid{
+		padding: 0 30px;
+	}
+	.header-style-5 .navbar-toggler,
+	.header-style-6 .navbar-toggler{
+		color: var(--juanit-blackish-color);
+	}
+	.header-style-5 .juanit-header-content-wrapper{
+		flex: 1;
+	}
+	.header-style-7 .juanit-main-header-area>.container-fluid{
+		padding: 0 30px;
+	}
+	.header-style-7 .navbar-toggler{
+		color: var(--juanit-blackish-color);
+	}
+	.header-style-8 .juanit-main-header-area .container-fluid{
+		padding: 0 30px;
+	}
+	.header-style-9 .juanit-header-search-btn a{
+		color: var(--juanit-white-color);
+		border-color: var(--juanit-white-color);
+	}
+	.header-style-9 .juanit-header-search-btn a:hover{
+		border-color: var(--juanit-global-color);
+	}
+	/*=== Section-Padding ===*/
+	.section-xl{
+		padding-top: 80px;	
+		padding-bottom: 80px;
+	}
+	.section-lgb {
+		padding-bottom:50px;
+	}
+	.section-md{
+		padding-top: 80px;
+		padding-bottom: 60px;
+	}
+	.section-lgt{
+		padding-top: 80px;
+	} 
+	.section-lg{
+		padding-top: 80px;
+		padding-bottom: 60px;
+	}
+	.section-lgx{
+		padding-top: 50px;
+		padding-bottom: 60px;
+	}
+	/*=== Section-Title ===*/
+	.juanit-heading-subheading .juanit-heading-desc br{
+		display: none;
+	}
+	/*=== Banner Slider ===*/
+	.juanit-slider-one .juanit-slider-item{
+		height: 800px;
+	}
+	.juanit-slider-one .juanit-sub-title{
+		font-size: 13px;
+		line-height: 22px;
+		margin-bottom: 10px;
+	}
+	.juanit-slider-one .juanit-title{
+		font-size: 61px;
+		line-height: 64px;
+	}
+	.juanit-slider-one .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.juanit-slider-five .juanit-slider-item{
+		height: 790px;
+	}
+	.juanit-slider-five .juanit-slider-content{
+		width: 465px;
+	}
+	.juanit-slider-five .juanit-title{
+		font-size: 50px;
+		line-height: 50px;
+	}
+	/*=== Homepage 01 ===*/
+	.about-one-leftbox{
+		margin-left: 30px;
+	}
+	.about-one-rightbox{
+		padding: 0 15px 0 30px;
+	}
+	.service-one{
+		padding: 140px 0px 70px 0px;
+	}
+	.juanit-service-style-2 .juanit-featured-wrapper{
+		clip-path: unset;
+		border-radius: 30px
+	}
+	.juanit-service-style-2.juanit-ele-service .juanit-service-btn{
+		bottom: 10px !important;
+		right: 10px !important;
+		z-index: 2;
+	}
+	.juanit-service-text{
+		margin-top: 50px;
+	}
+	.portfolio-one{
+		padding: 70px 0px 50px 0px;
+	}
+	.portfolio-one .juanit-sortable-list-ul{
+		text-align: left;
+	}
+	.juanit-portfolio-style-3 .juanit-portfolio-title{
+		font-size: 20px;
+		line-height: 26px;
+	}
+	.juanit-portfolio-style-3 .juanit-portfolio-btn i{
+		font-size:20px;
+		line-height:20px;
+	}
+	.portfolio-one .juanit-sortable-list a{
+		padding-left: 0;
+	}
+	.testimonial-one{
+		padding-top: 80px;
+	}
+	.testimonial-one .swiper-slider{
+		padding-bottom: 170px;
+	}
+	.juanit-testimonial-style-1 .juanit-box-content-wrap::before{
+		clip-path: unset;
+		border-radius: 30px;
+	}
+	.juanit-testimonial-style-1 .juanit-featured-wrapper img{
+		top: auto;
+		right: 10px;
+		bottom: 10px;
+	}
+	.video-section-one{
+		padding: 120px 0px 120px 0px;
+	}
+	.juanit-blog-style-2 .juanit-post-title{
+		font-size: 20px;
+		line-height: 26px;
+	}
+	.juanit-blog-style-3 .post-item{
+		display: block !important;
+		overflow: hidden;
+	} 
+	.juanit-blog-style-3 .juanit-featured-container{
+		max-width: 100% !important;
+		overflow: hidden;
+		border-radius: 0 !important;
+	}
+	.juanit-blog-style-3 .juanit-featured-container .juanit-bg-image{
+		height: 300px;
+		border-radius: 0;
+	}
+	.juanit-blog-style-3 .juaniinfotech-box-content{
+		padding: 35px 80px 35px 25px;
+	}
+	.juanit-blog-style-3 .juaniinfotech-box-content{
+		min-height: 100%;
+		border-radius: 0 0 30px 30px;
+	}
+	.juanit-blog-style-3 .juanit-post-title{
+		font-size: 26px;
+		line-height: 34px;
+	}
+	/*=== Homepage 02 ===*/
+	.juaniinfotech-ele-fid-style-1 .juanit-fld-contents{
+		display: block !important;
+	}
+	.juaniinfotech-ele-fid-style-1 .juanit-fid-sub{
+		margin: 15px 0 0 !important;
+	}
+	.juaniinfotech-ele-fid-style-1 .juanit-circle-outer,
+	.juaniinfotech-ele-fid-style-1 .juanit-fid-sub{
+		text-align: center;
+	}
+	.juanit-service-style-1 .juanit-service-description{
+		margin: 20px 0 0 0 !important;
+	}
+	.juanit-service-style-1 .juanit-box-content-inner{
+		padding: 0 10px !important;
+	}
+	.juanit-service-style-1-new .juanit-heading-subheading .juanit-element-title{
+		display: block;
+		overflow: unset;
+	}
+	.marquee-two {
+		padding: 55px 0 60px 0;
+	}
+	.accordion-two-rightbox{
+		padding-left: 0;
+	}
+	.accordion-two-rightbox .chair-img{
+		left: -22%;
+	}
+	.juanit-portfolio-style-2 .juaniinfotech-box-content{
+		bottom: 30px;
+		left: 30px;
+		right: 30px;
+		padding: 15px 25px;
+	}
+	.juanit-portfolio-style-2 .juanit-portfolio-title{
+		font-size: 18px;
+		line-height: 20px;
+	}
+	.juanit-portfolio-style-2 .juanit-port-cat a{
+		font-size: 12px;
+		line-height: 22px;
+	}
+	.process-section-two{
+		padding: 120px 0px 80px 0px;
+	}
+	.testimonial-two{
+		padding: 80px 0px 80px 0px;
+	}
+	.testimonial-two .juanit-testimonialbox-left{
+		padding: 80px 15px 0 0;
+	}
+	.juanit-testimonial-style-2 .juaniinfotech-box-content-inner{
+		padding: 30px;
+	}
+	.juanit-testimonial-style-2 .juanit-featured-wrapper{
+		width: 270px;
+	}
+	.testimonial-two .ihbox-style-area{
+		left: 20px;
+	}
+	.client-two-area{
+		margin-top: 70px;
+	}
+	/*=== Homepage 03 ===*/
+	.juanit-client-style-1 .juanit-border-wrapper {
+		padding: 10px 50px;
+	}
+	.about-section-three{
+		padding: 120px 0px 080px 0px;
+	}
+	.about-three-left-area{
+		padding: 0 60px 0 15px;
+	}
+	.about-three-rightbox .fid-style-area{
+		left: -9px;
+		top: 9px;
+	}
+	.about-three-img2{
+		bottom: 0;
+	}
+	.juanit-extend-animation {
+        clip-path: unset !important;
+    }
+	.juanit-service-style-3 .juaniinfotech-box-number{
+		right: 20px;
+		top: 20px;
+		font-size: 30px;
+		line-height: 40px;
+	}
+	.juanit-service-highlight h2{
+		font-size: 80px;
+		bottom: -130px;
+	}
+	.juanit-tab .nav .nav-item a{
+		padding-left: 30px;
+        width: 290px;
+	}
+	.juanit-tab .tab-content,
+	.juanit-tab .juanit-tab-list{
+		padding-left: 30px;
+	}
+	.twentytwenty-container img, 
+	.twentytwenty-container {
+        height: 630px !important;
+        object-fit: cover;
+    }
+	.juanit-portfolio-style-1 .juaniinfotech-box-content{
+		bottom: 30px;
+		left: 30px;
+		right: 30px;
+	}
+	.juanit-portfolio-style-1 .juanit-portfolio-title{
+		font-size: 18px;
+		line-height: 20px;
+	}
+	.juanit-portfolio-style-1 .juanit-port-cat a{
+		font-size: 12px;
+		line-height: 22px;
+	}
+	.about-us-three-sec{
+		padding-bottom: 80px;
+	}
+	.blog-three-right-col{
+		padding-left: 30px;
+	}
+	/*=== Homepage 04 ===*/	
+	.about-four-center-area{
+		padding: 0px 10px 0px 10px;
+	}
+	.about-four-lamp-img{
+		bottom: -148%;
+	}
+	.service-section-four{
+		padding: 140px 0 70px 0;
+	}
+	.juanit-element-static-box-style-2 .juanit-main-static-slider{
+		flex-direction: column;
+	}
+	.juanit-element-static-box-style-2 .swiper-static-slide-images,
+	.juanit-element-static-box-style-2 .swiper-static-slide-nav{
+		width: 100%;
+	}
+	.juanit-element-static-box-style-2 .swiper-static-slide-images{
+		margin: 12px 0 0 !important;
+	}
+	.juanit-element-static-box-style-2 .swiper-static-slide-nav{
+		height: auto;
+		margin: 0 0 12px !important;
+	}
+	.juanit-element-static-box-style-2 ul.juanit-hover-inner{
+		padding: 50px 0;
+	}
+	.juaniinfotech-ele-fid-style-5 .juanit-fld-wrap{
+		flex-direction: column;
+		text-align: center;
+	}
+	.juaniinfotech-ele-fid-style-5 .juanit-fid-title{
+		margin-left: 0;
+	}
+	.ihbox-section-four{
+		padding-bottom: 60px;
+	}
+	.ihbox-style-10-bg-area{
+		padding: 80px 30px;
+	}
+	.testimonial-four-box{
+		padding: 100px 30px 0 30px;
+	}
+	.testimonial-four-rightbox{
+		padding: 100px 30px 0px 55px;
+	}
+	.testimonial-four-box .testimonial-four-bg{
+		left: 0;
+	}
+	.juanit-iconbox-20-new .juanit-ihbox-style-20 .juanit-ihbox-headingicon::before{
+		right: 93%;
+	}
+	.testimonial-four-spacing{
+		padding-left: 45px;
+	}
+	.juanit-testimonial-style-4 .juaniinfotech-post-item{
+		padding: 90px 50px 100px;
+	}
+	.juanit-testimonial-style-4 .juaniinfotech-post-item::before{
+		font-size: 180px;
+		line-height: 180px;
+	}
+	.testimonial-four-rightbox .ihbox-style-2-area{
+		margin-top: 130px;
+		padding-top: 50px;
+	}
+	/*=== Homepage 05 ===*/	
+	.service-section-five{
+		padding: 80px 0 0 0;
+	}
+	.service-five-header-area .fid-style-area{
+		display: none;
+	}
+	.about-five-bg{
+		background-image: none;
+	}
+	.ihbox-five .container{
+		padding: 0;
+	}
+	.juanit-element-portfolio-style-4 .juanit-portfolio-title{
+		font-size: 20px;
+		line-height: 36px;
+	}
+	.about-us-five-bg{
+		padding: 100px 0 100px 15px;
+	}
+	.pricing-five-head-area{
+		padding: 80px 15px 80px 0px;
+	}
+	.pricing-five-area{
+		padding: 80px 0px 80px 0px;
+	}
+	.testimonial-five-right-box{
+		padding: 80px 55px 80px 30px;
+	}
+	/*=== Homepage 06 ===*/	
+	.ihbox-six-left-area {
+        padding: 80px 0px 0px 15px;
+    }
+	.ihbox-six-right-area{
+		padding: 80px 10px 80px 70px;
+	}
+	.juanit-portfolio-style-5 .juaniinfotech-box-content{
+		bottom: 30px;
+		left: 30px;
+		right: 30px;
+		padding: 15px 25px;
+	}
+	.juanit-portfolio-style-5 .juanit-portfolio-title{
+		font-size: 18px;
+		line-height: 20px;
+	}
+	.juanit-portfolio-style-5 .juanit-port-cat a{
+		font-size: 12px;
+		line-height: 22px;
+	}
+	.juanit-portfolio-style-5 .juanit-portfolio-btn a{
+		width: 40px;
+		height: 40px;
+		font-size: 10px;
+		line-height: 43px;
+	}
+	.testimonial-six-bg{
+		padding: 80px 15px 80px 0;
+		margin-top: 30px;
+	}
+	.testimonial-six-bg .swiper-slider{
+		margin-left: 45px;
+	}
+	/*=== Homepage 07 ===*/	
+	.width-100-tablet,
+	.about-seven-left-box .first-img{
+		width: 100%;
+	}
+	.about-seven-left-box{
+		padding: 0px 50px 30px 15px;
+		margin: 0px 0px 30px 30px;
+	}
+	.about-seven-right-box{
+		padding: 30px 18px 0px 10px;
+	}
+	.service-section-seven{
+		padding: 110px 30px 80px 30px;
+	}
+	.juanit-portfolio-style-7 .juaniinfotech-box-content{
+		left: 30px;
+		right: 30px;
+	}
+	.juanit-portfolio-style-7 .juanit-portfolio-title{
+		font-size: 18px;
+		line-height: 20px;
+	}
+	.portfolio-section-seven{
+		padding: 60px 0px 0px 0px;
+	}
+	.offer-area-bg{
+		padding: 100px 0px 100px 0px;
+	}
+	.juanit-testimonial-style-7 .juaniinfotech-post-item{
+		padding: 60px 60px 50px 60px;
+	}
+	.about-us-section-seven .about-us-left-box, 
+	.about-us-section-seven .about-us-center-box, 
+	.about-us-section-seven .about-us-right-box{
+		padding: 50px 30px 80px 30px;
+	}
+	.about-us-section-seven .juanit-heading-subheading .juanit-title{
+		font-size: 26px;
+	}
+	.about-us-section-seven .juanit-btn-style-text{
+		right: 40px;
+	}
+	.about-us-section-seven .juanit-btn-wrap .juanit-btn{
+		padding: 13px 20px;
+		font-size: 15px;
+	}
+	.about-us-section-seven .juanit-btn-wrap .juanit-btn::after{
+		width: 40px;
+        height: 40px;
+        line-height: 40px;
+        top: 5px;
+	}
+	/*=== Homepage 08 ===*/	
+	.ihbox-eight-slider-box{
+		padding: 50px 30px 50px 30px;
+	}
+	.about-eight-left-box .frame-img,
+	.about-eight-right-box .clock-img{
+		display: none;
+	}
+	.about-eight-left-box{
+		padding-left: 60px;
+	}
+	.about-eight-right-box{
+		padding: 30px 30px 0px 30px;
+	}
+	.about-eight-ihbox-style{
+		margin-top: -50px;
+		padding-left: 55px;
+	}
+	.about-eight-ihbox-style-bg{
+		padding: 30px;
+	}
+	.about-eight-left-box .about-img-second{
+		top: 12%;
+	}
+	.about-eight-ihbox-style-bg .col-md-6.pe-md-5,
+	.about-eight-ihbox-style-bg .col-md-6.ps-md-5{
+		padding: 0 !important;
+	}
+	.portfolio-section-eight{
+		padding: 80px 30px;
+	}
+	.before-after-section-eight{
+		padding: 60px 0px 80px 0px;
+	}
+	.before-after-eight-left-top{
+		padding-left: 30px;
+	}
+	.juanit-element-team-style-3 .container{
+		padding: 0 32px;
+	}
+	.client-sec-eight .fid-style-area{
+		padding: 30px;
+	}
+	.juanit-element-blog-style-5 .juanit-blog-group-left,
+	.juanit-element-blog-style-5 .juanit-blog-group-right{
+		width: 100%;
+	}
+	/*=== Homepage 09 ===*/	
+	.about-section-nine{
+		padding: 80px 0 40px 0;
+	}
+	.service-nine-left-box{
+		padding: 80px 0 0 0;
+	}
+	.service-nine-left-box .ihbox-style-18-area{
+		right: -87px;
+		top: 158px;
+	}
+	.service-nine-left-box .ihbox-style-23-area{
+		bottom: -9px;
+	}
+	.service-nine-right-box{
+		padding-top: 120px;
+	}
+	.juanit-element-static-box-style-4 .juanit-static-box-title h5{
+		margin-bottom: 10px;
+	}
+	.juanit-element-static-box-style-4 .swiper-static-slide-nav{
+		padding: 30px 0 0 25px;
+	}
+	.juanit-element-static-box-style-4 .juanit-static-title-desc-inner{
+		left: 35px;
+		top: 120px;
+	}
+	.fid-section-nine{
+		padding: 0 15px 70px 15px;
+	}
+	.juaniinfotech-ele-fid-style-8 .juanit-fid-inner{
+		font-size: 80px;
+		line-height: 90px;
+	}
+	.juanit-fid-text-style-normal .juaniinfotech-ele-fid-style-8 .juanit-fid-before span,
+	.juanit-fid-text-style-normal .juaniinfotech-ele-fid-style-8 .juanit-fid span{
+		font-size: 60px;
+	}
+	.juaniinfotech-ele-fid-style-8 .juanit-fid span{
+		margin-left: -20px;
+	}
+	.juanit-fid-text-style-normal .juaniinfotech-ele-fid-style-8 .juanit-fid span{
+		margin-left: -15px;
+	}
+	.about-us-nine-bg{
+		padding: 80px 30px 80px 0px;
+	}
+	.testimonial-section-nine{
+		padding: 80px 0px 70px 0px;
+	}
+	/*=== Our History ===*/	
+	.juanit-element-timeline-style-1 .container-fluid{
+		padding: 0 30px !important;
+	}
+	/*=== Team Single Details ===*/	
+	.juanit-team-single-info .juanit-sticky-col{
+		padding-top: 80px;
+	}
+	.team-single .juanit-entry-content{
+		padding: 0;
+	}
+	.team-single .comment-respond{
+		margin-bottom: 80px;
+	}
+	/*=== Service Detail ===*/
+	.service-right-col,
+	.service-left-col,
+	.blog-right-col,
+	.blog-left-col{
+		flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+	}
+	.juaniinfotech-ele-fid-style-3 .juanit-fld-contents{
+		display: block !important;
+	}
+	.juaniinfotech-ele-fid-style-3 .juanit-fid-sub{
+		margin: 15px 0 0 !important;
+	}
+	.juaniinfotech-ele-fid-style-3 .juanit-circle-outer,
+	.juaniinfotech-ele-fid-style-3 .juanit-fid-sub{
+		text-align: center;
+	}
+	.service-left-col,
+	.blog-left-col{
+		padding-top: 60px;
+	}
+	.widget.juanit-service-ad .juanit-service-ads{
+		padding: 80px 30px 70px;
+	}
+	/*=== Portfolio Grid No Gap ===*/
+	.pf-grid-no-gap .container-fluid{
+		padding: 0 30px !important;
+	}	
+	/*=== Portfolio Detail ===*/
+	.site-content{
+		padding-left: 30px;
+		padding-right: 30px;
+	}
+	.portfolio-single .juanit-short-description{
+		padding-top: 0;
+	}
+	.portfolio-single .juanit-portfolio-lines-wrapper ul{
+		grid-template-columns: repeat(3, 1fr);
+	}
+	.juanit-ihbox-style-15 .juanit-ihbox-contents{
+		padding: 40px 0 0 40px;
+	}
+	.juanit-ihbox-style-15 .juanit-ihbox-svg-wrapper,
+	.juanit-ihbox-style-15 .juanit-ihbox-icon-wrapper:not(.juanit-ihbox-icon-type-image){
+		font-size: 100px;
+		line-height: 120px;
+		top: 20px;
+	}
+	.juanit-ihbox-style-15 .juanit-element-title{
+		margin-bottom: 0;
+	}
+	.portfolio-single .ihbox-style-15-area{
+		margin: 0;
+	}
+	/*=== Blog Classic ===*/
+	.blog-details > .container,
+	.blog-classic-content .site-content > .container{
+		padding: 0;
+	}
+	.post.blog-classic{
+		margin-bottom: 30px;
+	}
+	.sidebar .widget{
+		margin-bottom: 35px;
+	}
+	/*=== Blog Details ===*/
+	.blog-details .juanit-entry-content .juanit-block-column:first-child{
+		padding: 0 0 20px 0;
+	}
+	.blog-details .juanit-entry-content .juanit-block-column:last-child{
+		padding-left: 0;
+	}
+	.blog-details .post-navigation .nav-links a{
+		width: auto;
+	}
+	/*=== Contact Us ===*/
+	.contact-form-area{
+		margin: 80px 0px 50px 0px;
+		padding: 50px 50px 50px 50px;
+	}
+	/*=== Footer ===*/
+	.site-footer .container{
+		padding: 0 30px;
+	}
+	.footer-style-1 .juanit-footer-widget-area{
+		padding-top: 20px;
+	}
+	.footer-style-2 .container{
+		padding: 0 30px;
+	}
+	.footer-style-2{
+		padding: 40px 0 40px;
+	}
+	.footer-style-2 .juanit-footer-widget-area .widget_text{
+		padding-top: 32px;
+	}
+	.footer-style-2 .juanit-footer-big-area{
+		padding: 10px 30px 40px;
+	}
+	.footer-style-2 .juanit-footer-right .juanit-footer-bg-image img{
+		width: 100%;
+	}
+	.footer-style-3{
+		padding-top: 80px;
+	}
+	.footer-style-3 .juanit-footer-big-area .juanit-footer-logo img{
+		max-height: 80px;
+		margin-bottom: 30px;
+	}
+	.footer-style-3 .juanit-footer-widget-area{
+		padding-bottom: 80px;
+	}
+	.footer-style-3 .juanit-footer-text-inner::before{
+		left: 10px;
+	}
+	.footer-style-3 .juanit-footer-text-inner:after{
+		right: 10px;
+	}
+}
+
+@media(max-width:1199px){
+	/*=== Homepage 07 ===*/
+	.juanit-tab.style-2 .juanit-tab-inner-content{
+		padding: 40px 40px 110px;
+	}
+	.juanit-tab.style-2 .juanit-tab-highlight{
+		right: inherit;
+        top: inherit;
+        bottom: -90px;
+        left: 50% !important;
+        transform: translateX(-50%);
+	}
+}
+
+@media(max-width:1100px){
+	/*=== Homepage 02 ===*/
+	.juanit-blog-style-1 .juanit-post-title{
+		font-size: 22px;
+		line-height: 28px;
+	}
+}
+
+@media(max-width:1024px) {
+	/*=== Section-Title ===*/
+	.juanit-heading-subheading .juanit-title,
+	.juanit-heading .juanit-title{
+		font-size: 40px;
+		line-height: 46px;
+	}
+	.juanit-heading-desc br{
+		display: none;
+	}
+	/*=== Section-Padding ===*/
+	.section-lgb{
+		padding-bottom: 40px;
+	}
+	.section-md{
+		padding-top: 60px;
+		padding-bottom: 50px;
+	}
+	/*=== Banner Slider ===*/
+	.juanit-slider-one .juanit-slider-item{
+		height: 650px;
+	}
+	.juanit-slider-one .juanit-title {
+        font-size: 52px;
+        line-height: 55px;
+    }
+	.juanit-slider-two .juanit-slider-item {
+        padding: 240px 0 160px 0;
+    }
+	.juanit-slider-two .juanit-sub-title {
+        font-size: 43px;
+        line-height: 50px;
+    }
+	.juanit-slider-two .juanit-title {
+        font-size: 132px;
+        line-height: 132px;
+    }
+	.juanit-slider-two .juanit-desc{
+		font-size: 13px;
+        line-height: 26px;
+		margin-bottom: 25px;
+		padding-top: 18px;
+	}
+	.juanit-slider-three .juanit-slider-item{
+		height: 600px;
+	}
+	.juanit-slider-three .juanit-slider-content{
+		width: 400px;
+		padding: 40px 30px 50px 40px;
+	}
+	.juanit-slider-three .juanit-title{
+		font-size: 43px;
+		line-height: 43px;
+	}
+	.juanit-slider-three .juanit-slider-content .juanit-desc{
+		font-size: 13px;
+	}
+	.juanit-slider-three .juanit-button-wrap .juanit-btn:after,
+	.juanit-slider-five .juanit-button-wrap .juanit-btn:after{
+		right: -24px;
+		font-size: 10px;
+		width: 40px;
+		height: 40px;
+		line-height: 40px;
+	}
+	.juanit-slider-four .juanit-slider-item{
+		height: 530px;
+	}
+	.juanit-slider-four .juanit-sub-title{
+		font-size: 13px;
+		line-height: 19px;
+	}
+	.juanit-slider-four .juanit-slider-content{
+		padding-left: 80px;
+	}
+	.juanit-slider-four .juanit-title{
+		font-size: 86px;
+		line-height: 86px;
+	}
+	.juanit-slider-four .juanit-slider-content .juanit-desc{
+		font-size: 17px;
+		line-height: 22px;
+	}
+	.juanit-slider-five .juanit-slider-item{
+		height: 670px;
+	}
+	.juanit-slider-five .juanit-slider-content{
+		width: 400px;
+	}
+	.juanit-slider-five .juanit-title{
+		font-size: 42px;
+		line-height: 42px;
+	}
+	.juanit-slider-five .juanit-slider-content .juanit-desc{
+		font-size: 13px;
+	}
+	.about-five-left-box{
+		padding: 330px 0;
+	}
+	.about-five-rightbox{
+		padding: 50px 0px 0px 15px;
+	}
+	.juanit-slider-six .juanit-slider-item{
+		padding: 180px 0 200px 0;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-sub-title{
+		font-size: 14px;
+		line-height: 22px;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title{
+		font-size: 100px;
+		line-height: 100px;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title-small{
+		font-size: 36px;
+		line-height: 36px;
+	}
+	.juanit-slider-seven .juanit-slider-item{
+		height: 600px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-sub-title{
+		font-size: 9px;
+		line-height: 14px;
+		padding: 4px 14px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-title{
+		font-size: 58px;
+		line-height: 58px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-desc{
+		font-size: 13px;
+		line-height: 22px;
+		margin-bottom: 15px;
+	}
+	.juanit-slider-seven .swiper-horizontal>.swiper-pagination-bullets,
+	.juanit-slider-eight .swiper-buttons,
+	.juanit-slider-nine .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.juanit-slider-eight .juanit-slider-item{
+		height: 610px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-sub-title{
+		font-size: 13px;
+		line-height: 22px;
+		margin-bottom: 0;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title{
+		font-size: 100px;
+		line-height: 100px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title-small{
+		font-size: 50px;
+		line-height: 50px;
+		margin-bottom: 25px;
+	}
+	.juanit-slider-nine .juanit-slider-item{
+		height: 670px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-sub-title{
+		font-size: 9px;
+		line-height: 14px;
+		padding: 4px 11px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-title{
+		font-size: 72px;
+		line-height: 72px;
+	}
+	/*=== Homepage 1 ===*/
+	.about-one-leftbox{
+		height: auto	;
+		padding: 250px 0;
+		margin: 0 15px 60px 15px;
+	}
+	.about-one-rightbox {
+        padding: 0 15px 0 15px;
+    }
+	.juaniinfotech-ele-fid-style-2 .juanit-fid-inner{
+		font-size: 80px;
+		line-height: 90px;
+	}
+	.service-one{
+		padding: 120px 0px 70px 0px;
+	}
+	.ihbox-one-left-col, 
+	.ihbox-one-img-col,
+	.ihbox-one-right-col{
+		width: 100%;
+	}
+	.ihbox-one-left-col{
+		margin-top: 30px;
+	}
+	.juanit-miconheading-style-8 .juanit-ihbox-style-8 .juanit-ihbox-box{
+		margin-bottom: 10px;
+	}
+	.ihbox-one-img-col .ihbox-imgbox{
+		padding: 30px 0;
+	}
+	.pricing-one-rightbox{
+		padding: 60px 30px 0px 15px;
+	}
+	.testimonial-one .juanit-testimonialbox-left{
+		padding: 0;
+	}
+	.testimonial-one .juanit-testimonialbox-left:before{
+		font-size: 100px;
+		line-height: 100px;
+	}
+	.testimonial-one .ihbox-style-area{
+		left: 6%;
+	}
+	.testimonial-one .swiper-button-prev{
+		right: 12%;
+	}
+	.video-section-one{
+		padding: 80px 0px 80px 0px;
+	}
+	.juanit-heading-subheading-style-1 .juanit-title{
+		font-size: 35px;
+		line-height: 45px;
+	}
+	.blog-one-right-col{
+		padding: 60px 0 0 0;
+	}
+	/*=== Homepage 2 ===*/
+	.about-two-content{
+		padding: 60px 15px 0 15px;
+	}
+	.accordion-two-area {
+        padding: 0 18px 0 18px;
+    }
+	.accordion-two-rightbox{
+		margin: 50px 30px 0px 100px;
+	}
+	.accordion-two-rightbox .chair-img{
+		left: -13%;
+	}
+	.accordion-two-rightbox .floor-img{
+		text-align: center;
+	}
+	.juanit-portfolio-style-2 .juaniinfotech-box-content{
+		left: 10px;
+		right: 10px;
+		bottom: 10px;
+		padding: 10px 15px;
+		border-radius: 15px;
+	}
+	.testimonial-two{
+		padding: 80px 0px 40px 0px;
+	}
+	.testimonial-two .juanit-testimonialbox-left{
+		padding: 0;
+	}
+	.testimonial-two .juanit-testimonialbox-left:before{
+		top: -35px;
+        font-size: 100px;
+        line-height: 110px;
+	}
+	.testimonial-two .ihbox-style-area{
+		top: 480px;
+	}
+	.client-two-area{
+		margin-top: 150px;
+	}
+	.footer-style-2 .juanit-footer-big-area .container{
+		padding: 0;
+	}
+	.footer-style-2 .juanit-footer-big-area .juanit-footer-left{
+		padding: 35px 35px;
+	}
+	/*=== Homepage 3 ===*/
+	.about-section-three{
+		padding: 60px 0px 60px 0px;
+	}
+	.about-three-rightbox{
+		padding: 90px 0 0 0;
+	}
+	.about-three-left-area{
+		padding: 0 15px 0 15px;
+	}
+	.about-three-rightbox .fid-style-area{
+		left: 30px;
+		top: 92px;
+	}
+	.about-three-img1{
+		text-align: center;
+	}
+	.about-three-img2{
+		left: 30px;
+	}
+	.service-three .juanit-servicebox-right{
+		padding-right: 0;
+	}
+	.juanit-tab{
+		align-items: start;
+	}
+	.juanit-tab .juanit-tab-img img{
+		width: 100%;
+	}
+	.juanit-tab .juanit-tab-list{
+		padding: 30px 0 0 0;
+	}
+	.juanit-tab .juanit-tab-list .list-group{
+		margin-top: 20px;
+	}
+	.ihbox-section-three{
+		padding-bottom: 70px;
+	}
+	.ihbox-section-three .container{
+		padding: 0 !important;
+	}
+	.ihbox-section-three .juanit-col-20:nth-child(4), 
+	.ihbox-section-three .juanit-col-20:last-child{
+		padding-top: 20px;
+	}
+	.about-us-three-content{
+		padding: 0px 30px 0px 15px;
+	}
+	.about-us-three-sec .single-img{
+		text-align: center;
+		padding: 50px 0 0 0;
+	}
+	.about-us-three-sec .fid-style-area {
+		padding: 40px 0px 0px 0px;
+	}
+	.about-us-three-sec{
+		padding-bottom: 50px;
+	}
+	.testimonial-three-bg{
+		padding: 250px 0;
+		margin: 0 30px;
+	}
+	.testimonial-three-main{
+		margin: 30px 30px 0 30px;
+	}
+	.blog-three-right-col{
+		padding: 30px 0 0 0;
+	}
+	/*=== Homepage 04 ===*/
+	.frame-clock-img{
+		margin: 0px 30px 0px 0px;
+	}
+	.home4-about-02-img{
+		margin-left: 30px;
+	}
+	.about-four-center-area{
+		margin: 50px 0;
+	}
+	.about-four-lamp-img{
+		bottom: -15%;
+		left: -15px;
+	}
+	.service-section-four{
+		padding: 80px 0 70px 0;
+	}
+	.juaniinfotech-ele-fid-style-5 .juanit-fid-inner{
+		font-size: 75px;
+		line-height: 85px;
+		min-width: inherit;
+	}
+	.ihbox-section-four .container{
+		padding: 0;
+	}
+	.ihbox-section-four .juanit-heading{
+		margin-bottom: 30px;
+	}
+	.ihbox-section-four .juanit-col-20:nth-child(4),
+	.ihbox-section-four .juanit-col-20:last-child,
+	.ihbox-five .juanit-col-20:nth-child(4),
+	.ihbox-five .juanit-col-20:last-child,
+	.ihbox-sec-six .juanit-col-20:nth-child(4),
+	.ihbox-sec-six .juanit-col-20:last-child{
+		padding-top: 20px;
+	}
+	.testimonial-four-box .testimonial-four-bg{
+		right: 30px;
+	}
+	.testimonial-four-spacing{
+		padding-right: 30px;
+	}
+	.testimonial-four-rightbox{
+		padding: 100px 30px 50px 30px;
+	}
+	.testimonial-four-rightbox .ihbox-style-2-area{
+		padding-top: 40px;
+		margin-top: 100px;
+	}
+	/*=== Homepage 05 ===*/
+	.juanit-element-portfolio-style-4 .swiper-hover-slide-nav .juanit-content-box-inner{
+		height: 50vh;
+	}
+	.juanit-static-box-style-1,
+	.juanit-static-box-style-1.juanit-active{
+		flex:auto
+	}
+	.juanit-static-box-style-1 .juanit-bg-imgbox .juanit-static-box-title{
+		opacity: 0
+	}
+	.juanit-static-box-style-1 .juanit-content-box{
+		opacity: 1;
+		visibility: visible
+	}
+	.juanit-static-box-style-1 .juanit-content-box{
+		padding: 60px
+	}
+	.juanit-static-box-style-1 .juanit-content-box{
+		transform: scale(1)
+	}
+	.juanit-static-box-style-1{
+		height: 400px
+	}
+	.juanit-static-box-style-1 .juanit-bg-imgbox .juanit-box-number,
+	.juanit-static-box-style-1 .juanit-bg-imgbox .juanit-static-btn{
+		display: none;
+	}
+	.about-us-five-bg{
+		padding: 80px 100px 80px 15px;
+	}
+	.about-us-five-bg .juanit-heading-subheading .juanit-title{
+		font-size: 35px;
+		line-height: 45px;
+	}
+	.pricing-five-head-area{
+		padding: 80px 15px 60px 0px;
+	}
+	.pricing-five-area{
+		padding: 0 0 50px 0;
+	}
+	.testimonial-section-five{
+		padding: 0 10px;
+	}
+	.testimonial-five-left-box{
+		padding: 220px 0;
+	}
+	.testimonial-five-right-box{
+		margin-top: 30px;
+		padding: 80px 69px 80px 30px;
+	}
+	.testimonial-five-right-box .ihbox-style-area{
+		margin: 0;
+	}
+	.testimonial-five-right-box .swiper-horizontal>.swiper-pagination-bullets{
+		left: 101.7%;
+	}
+	/*=== Homepage 06 ===*/
+	.about-six-col-1,
+	.about-six-col-2,
+	.about-six-col-3{
+		width: 100%;
+	}
+	.about-six-col-2{
+		margin: 50px 0;
+	}
+	.about-six-img{
+		padding: 0;
+	}
+	.about-six-col-3{
+		padding: 0 12px;
+	}
+	.ihbox-six-right-area {
+        padding: 30px 10px 60px 10px;
+    }
+	.juanit-portfolio-style-5 .juaniinfotech-box-content{
+		left: 10px;
+		right: 10px;
+		bottom: 10px;
+		padding: 10px 15px;
+		border-radius: 15px;
+	}
+	.ihbox-sec-six .container{
+		padding: 0 0 45px 0;
+	}
+	.juanit-team-style-2 .juanit-team-title{
+		font-size: 22px;
+		line-height: 28px;
+	}
+	.testimonial-six-bg .swiper-slider{
+		margin-left: 15px;
+	}
+	.pricing-six-rightbox{
+		padding-left: 0;
+	}
+	/*=== Homepage 07 ===*/
+	.service-section-seven{
+		padding: 20px 30px 80px 30px;
+	}
+	.service-section-seven .clock-img,
+	.service-section-seven .frame-img{
+		display: none;
+	}
+	.juanit-tab.style-2 .nav-tabs .nav-item a{
+		padding: 12px 20px;
+        font-size: 15px;
+	}
+	.portfolio-section-seven .juanit-portfolio-heading-wrapper{
+		padding: 30px;
+	}
+	.portfolio-section-seven .juanit-portfolio-heading-wrapper .juanit-heading-subheading .juanit-title{
+		font-size: 35px;
+		line-height: 36px;
+	}
+	.portfolio-section-seven .juanit-portfolio-btn{
+		bottom: 30px;
+	}
+	.offer-area-bg{
+		padding: 80px 100px 80px 10px;
+	}
+	.offer-area-bg .juanit-heading-subheading .juanit-title{
+		font-size: 35px;
+		line-height: 45px;
+	}
+	.testimonial-seven-bg{
+		padding: 80px 15px 80px 15px;
+		background-position: bottom right;
+	}
+	.testimonial-seven-left-img{
+		padding: 290px 0;
+	}
+	.testimonial-seven-right-box{
+		padding: 80px 0 0 0;
+	}
+	.juanit-testimonial-style-7 .juaniinfotech-post-item{
+		padding: 50px 50px 50px 50px;
+	}
+	.testimonial-seven-right-box .ihbox-style-area{
+		left: 0;
+		bottom: 0;
+	}
+	.about-us-section-seven .about-us-left-box{
+		margin-right: 0;
+	}
+	.about-us-section-seven .about-us-left-box .juanit-heading-subheading,
+	.about-us-section-seven .about-us-right-box .juanit-heading-subheading{
+		width: 100%;
+	}
+	.about-us-section-seven .about-us-center-box{
+		margin: 40px 0 40px 0;
+	}
+	.about-us-section-seven .about-us-right-box{
+		margin: 0;
+	}
+	.about-us-section-seven .juanit-btn-style-text{
+		right: 100px;
+	}
+	/*=== Homepage 08 ===*/
+	.accordion-eight-left-box,
+	.accordion-eight-area{
+		padding: 0px 12px;
+	}
+	.ihbox-eight-left-bg{
+		position: unset;
+		padding: 230px 0;
+	}
+	.ihbox-eight-slider-box{
+		margin-top: 30px;
+		padding: 50px 30px 20px 30px;
+	}
+	.about-eight-right-box{
+		padding: 0 15px;
+		margin-top: 50px;
+	}
+	.about-eight-ihbox-style{
+		margin-top: 50px;
+		padding-left: 15px;
+	}
+	.juanit-element-team-style-3 .container{
+		padding: 0 60px;
+	}
+	.before-after-section-eight{
+		padding: 60px 0px 50px 0px;
+	}
+	.before-after-eight-left-box{
+		padding-left: 15px;
+	}
+	.before-after-eight-right-box{
+		padding: 50px 18px 0 15px;
+	}
+	.testimonial-eight-left-box{
+		padding: 80px 20px 80px 0px;
+	}
+	.juaniinfotech-ele-fid-style-6 .juanit-fid-inner{
+		font-size: 80px;
+		line-height: 90px;
+	}
+	/*=== Homepage 09 ===*/
+	.about-section-nine{
+		padding: 80px 0 0 0;
+	}
+	.about-section-nine .juanit-col1, 
+	.about-section-nine .juanit-col2,
+	.about-section-nine .juanit-col3{
+		width: 100% !important;
+	}
+	.about-nine-left-box,
+	.about-nine-right-box{
+		padding: 0;
+	}
+	.about-nine-img{
+		margin: 50px 0 30px 0;
+	}
+	.juanit-miconheading-style-22 .juanit-ihbox-style-22 .juanit-ihbox-box{
+		margin-bottom: 10px;
+	}
+	.service-section-nine{
+		overflow: hidden;
+	}
+	.service-nine-left-box .service-left-img{
+		width: 100%;
+	}
+	.service-nine-right-box{
+		padding-top: 0;
+		margin-top: 60px;
+	}
+	.about-us-nine-bg{
+		padding: 80px 30px;
+	}
+	.about-us-nine-bg .about-us-content{
+		padding: 40px;
+	}
+	.testimonial-nine-arrow{
+		display: none;
+	}
+	/*=== Our Team ===*/
+	.juanit-team-style-1 .juanit-team-title{
+		font-size: 22px;
+		line-height: 28px;
+	}
+	/*=== Team Single Details ===*/
+	.team-single .juanit-team-detail{
+		margin-bottom: 50px;
+	}
+	.team-single .juanit-featured-img-wrapper img{
+		width: 100%;
+	}
+	.team-single .comment-respond{
+		margin-top: 50px;
+		margin-bottom: 0;
+	}
+	/*=== Portfolio Detail ===*/
+	.site-content{
+		padding-left: 15px;
+        padding-right: 15px;
+	}
+	.portfolio-single .juanit-featured-img-wrapper{
+		padding-bottom: 40px;
+	}
+	.portfolio-single .juanit-short-description p{
+		margin: 0;
+	}
+	.portfolio-single .portfolio-video-bg{
+		padding: 100px 0 100px 0;
+	}
+	/*=== Blog Classic ===*/
+	.blog-classic-content .site-content > .container ,
+	.blog-details > .container{
+        padding: 0 15px;
+    }
+	/*=== Contact Us ===*/
+	.contact-us-left-area {
+		padding: 80px 30px 0px 0px;
+	}
+	.contact-form-area{
+		margin: 0;
+	}
+	/*=== Footer ===*/
+	.footer-style-1 .juanit-footer-big-area br{
+		display: none;
+	}
+}
+
+@media(max-width:991px) {
+	/*=== Section-Title ===*/
+	.juanit-heading-subheading .juanit-title,
+	.juanit-heading .juanit-title{
+		font-size: 45px;
+		line-height: 50px;
+	}
+	/*=== Banner Slider ===*/
+	.juanit-slider-two .juanit-slider-item {
+        padding: 200px 0 120px 0;
+    }
+	.juanit-slider-two .juanit-sub-title{
+		font-size: 39px;
+		line-height: 45px;
+	}
+	.juanit-slider-two .juanit-title {
+        font-size: 118px;
+        line-height: 128px;
+    }
+	.juanit-slider-three .swiper-horizontal>.swiper-pagination-bullets,
+	.juanit-slider-five .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.juanit-slider-three .juanit-right-col,
+	.juanit-slider-five .juanit-right-col{
+		display: flex;
+		text-align: center;
+		justify-content: center;
+	}
+	.juanit-slider-four .juanit-slider-content{
+		padding-left: 0;
+	}
+	.juanit-slider-four .juanit-title{
+		font-size: 61px;
+		line-height: 61px;
+	}
+	.juanit-slider-four .swiper-buttons,
+	.juanit-slider-six .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.juanit-slider-five .juanit-slider-item{
+		height: 625px;
+	}
+	.juanit-slider-five .juanit-slider-content{
+		width: 470px;
+		margin-top: 70px;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title-small{
+		font-size: 27px;
+		line-height: 27px;
+	}
+	.juanit-slider-seven .juanit-slider-item{
+		height: 490px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-title{
+		font-size: 47px;
+		line-height: 47px;
+	}
+	.juanit-slider-seven .juanit-rotate-box{
+		left: auto;
+		right: 0;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title{
+		font-size: 86px;
+		line-height: 86px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-title{
+		font-size: 64px;
+		line-height: 64px;
+	}
+	/*=== Homepage 01 ===*/	
+	.juaniinfotech-ele-fid-style-2 .juanit-fid-icon-title{
+		justify-content: center;
+	}
+	.juaniinfotech-ele-fid-style-2 .juanit-fid-inner{
+		text-align: center;
+	}
+	.juanit-sortable-list-ul{
+		margin-bottom: 30px;
+	}
+	.juanit-sortable-list-ul li{
+		margin-bottom: 25px;
+	}
+	.testimonial-one .ihbox-style-area{
+		bottom: 8%;
+	}
+	/*=== Homepage 02 ===*/	
+	.juanit-service-style-1 .juaniinfotech-post-item .juanit-box-content-wrap{
+		padding: 15px 15px 40px;
+	}
+	.accordion-two-rightbox .chair-img{
+		bottom: -5%;
+	}
+	.juanit-ihbox-style-4 .juanit-ihbox-svg::after,
+	.juanit-ihbox-style-4 .juanit-ihbox-icon::after{
+		position: unset;
+		content: unset;
+	}
+	.testimonial-two .ihbox-style-area{
+		top: 430px;
+	}
+	/*=== Homepage 03 ===*/	
+	.juanit-service-highlight{
+		display: none;
+	}
+	.service-three .juanit-servicebox-right{
+		padding: 30px 0 0 20px;
+	}
+	/*=== Homepage 04 ===*/
+	.juanit-client-style-1.juanit-col-20 .juanit-border-wrapper {
+        padding: 10px 30px;
+    }
+	/*=== Homepage 05 ===*/
+	.service-five-header-area{
+		padding-top: 0;
+	}
+	.service-five-right-col{
+		padding: 50px 0 0 0;
+	}
+	.juanit-static-box-style-1 .juanit-content-box{
+		padding:50px
+	}
+	.testimonial-five-right-box .swiper-horizontal>.swiper-pagination-bullets{
+		left: 102.3%;
+	}
+	/*=== Homepage 06 ===*/
+	.pf-six-header-area .juanit-sortable-list-ul li{
+		margin-bottom: 0;
+	}
+	/*=== Homepage 07 ===*/
+	.juanit-testimonial-style-7 .juaniinfotech-post-item{
+		padding: 40px 40px 50px 40px;
+	}
+	/*=== Homepage 09 ===*/
+	.juanit-element-static-box-style-4 .juanit-main-static-slider{
+		flex-direction: column;
+	}
+	.juanit-element-static-box-style-4 .juanit-main-static-slider > *{
+		width: 100%;
+	}
+	.juanit-element-static-box-style-4 .juanit-static-title-desc-inner{
+		position: unset;
+		padding: 30px 30px 40px;
+		width: 100%;
+	}
+	.juanit-element-static-box-style-4 ul.juanit-hover-inner{
+		display: inline-block;
+		margin-bottom: 10px;
+	}
+	.juanit-testimonial-style-8 .juaniinfotech-post-item::after{
+		top: 35px;
+		right: 30px;
+		bottom: inherit;
+	}
+	/*=== Footer ===*/	
+	.site-footer .sb-instagram .sbi-images{
+		padding-top: 0;
+	}
+}
+
+@media(max-width:991px){
+	/*=== Footer ===*/	
+	.site-footer .sb-instagram .sbi-images{
+		grid-template-columns: repeat(3, 1fr);
+	}
+	.footer-style-3{
+		padding: 40px 0 0 0;
+	}
+	.footer-style-3 .juanit-newsletter{
+		flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+	}
+	.footer-style-3 .widget{
+		padding-top: 50px;
+	}
+	.footer-style-3 .juanit-footer-widget-area{
+		padding-bottom: 60px;
+	}
+}
+
+@media(max-width:768px){
+	/*=== Banner Slider ===*/
+	.juanit-slider-two .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.juanit-slider-seven .juanit-rotate-box,
+	.juanit-slider-seven .juanit-slider-content .juanit-desc{
+		display: none;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-title{
+		margin-bottom: 30px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-sub-title{
+		font-size: 13px;
+		line-height: 20px;
+	}
+	/*=== Homepage 05 ===*/
+	.juanit-element-portfolio-style-4 .juanit-portfolio-title{
+		font-size: 18px;
+		line-height: 24px;
+		margin-bottom: 10px;
+	}
+	.juanit-element-portfolio-style-4 .juanit-titlebox-wrap{
+		display: block;
+		padding: 20px;
+	}
+	/*=== Our Team ===*/
+	.juanit-team-style-1 .juanit-team-title{
+		font-size: 22px;
+		line-height: 32px;
+	}
+}
+
+@media(max-width:767px) {
+	/*=== Section-Padding ===*/
+	.section-xl{
+		padding-top: 60px;
+		padding-bottom: 60px;
+	}
+	.section-lgb {
+		padding-bottom: 30px;
+	}
+	.section-md{
+		padding-top: 40px;
+		padding-bottom: 40px;
+	} 
+	.section-lgt{
+		padding-top: 60px;
+	}
+	.section-lg{
+		padding-top: 60px;
+		padding-bottom: 50px;
+	}
+	.section-lgx{
+		padding-top: 40px;
+		padding-bottom: 20px;
+	}
+    /*=== Section-Title ===*/ 
+	.juanit-heading-subheading,
+	.juanit-heading{
+		margin-bottom: 30px;
+	}
+	.juanit-heading-subheading .juanit-title,
+	.juanit-heading .juanit-title{
+		font-size: 30px;
+		line-height: 35px;
+		letter-spacing: -1px;
+	}
+	/*=== Title Bar ===*/ 
+	.juanit-title-bar-content .juanit-tbar-title{
+		font-size: 50px;
+		line-height: 60px;
+	}	
+	/*=== Banner Slider ===*/
+	.juanit-slider-two .juanit-slider-item {
+        padding: 150px 0 60px 0;
+    }
+	.juanit-slider-two .juanit-sub-title{
+		font-size: 28px;
+		line-height: 35px;
+	}
+	.juanit-slider-two .juanit-title{
+		font-size: 83px;
+        line-height: 100px;
+	}
+	.juanit-slider-two .juanit-button-wrap .juanit-btn,
+	.juanit-slider-four .juanit-button-wrap .juanit-btn,
+	.juanit-slider-seven .juanit-button-wrap .juanit-btn,
+	.juanit-slider-eight .juanit-button-wrap .juanit-btn,
+	.juanit-slider-nine .juanit-button-wrap .juanit-btn{
+		font-size: 14px;
+		padding: 10px 25px;
+	}
+	.juanit-slider-two .juanit-button-wrap .juanit-btn:after,
+	.juanit-slider-four .juanit-button-wrap .juanit-btn:after,
+	.juanit-slider-seven .juanit-button-wrap .juanit-btn:after,
+	.juanit-slider-eight .juanit-button-wrap .juanit-btn:after,
+	.juanit-slider-nine .juanit-button-wrap .juanit-btn:after{
+		width: 43px;
+		height: 43px;
+		line-height: 43px;
+	}
+	.juanit-slider-three .juanit-slider-item{
+		height: 500px;
+	}
+	.juanit-slider-three .juanit-slider-content{
+		width: 312px;
+		padding: 35px 20px 40px 20px;
+	}
+	.juanit-slider-three .juanit-title{
+		font-size: 33px;
+		line-height: 33px;
+	}
+	.juanit-slider-three .juanit-slider-content .juanit-desc{
+		font-size: 10px;
+		line-height: 18px;
+		margin-bottom: 10px;
+	}
+	.juanit-slider-four .juanit-slider-item{
+		height: 350px;
+	}
+	.juanit-slider-four .juanit-sub-title{
+		font-size: 11px;
+		line-height: 17px;
+	}
+	.juanit-slider-four .juanit-title{
+		font-size: 42px;
+		line-height: 42px;
+	}
+	.juanit-slider-four .juanit-slider-content .juanit-desc{
+		font-size: 14px;
+		line-height: 19px;
+		margin-bottom: 20px;
+	}
+	.juanit-slider-five .juanit-slider-item{
+		height: 420px;
+	}
+	.juanit-slider-five .juanit-slider-content{
+		width: 312px;
+		padding: 30px 30px 30px 30px;
+	}
+	.juanit-slider-five .juanit-title{
+		font-size: 33px;
+		line-height: 33px;
+		margin-bottom: 10px;
+	}
+	.juanit-slider-five .juanit-slider-content .juanit-desc{
+		font-size: 10px;
+		margin-bottom: 10px;
+	}
+	.juanit-slider-six .juanit-slider-item{
+		padding: 120px 0 110px 0;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-sub-title{
+		font-size: 11px;
+		line-height: 18px;
+		padding: 3px 10px;
+		margin-bottom: 15px;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title{
+		font-size: 62px;
+		line-height: 62px;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title-small{
+		font-size: 15px;
+		line-height: 15px;
+	}
+	.juanit-slider-seven .juanit-slider-item{
+		height: 350px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-sub-title{
+		font-size: 9px;
+		line-height: 14px;
+		letter-spacing: 0;
+		margin-bottom: 10px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-title{
+		font-size: 35px;
+		line-height: 35px;
+	}
+	.juanit-slider-eight .juanit-slider-item{
+		height: 415px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-sub-title{
+		font-size: 11px;
+        line-height: 18px;
+		letter-spacing: 0px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title{
+		font-size: 62px;
+		line-height: 62px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title-small{
+		font-size: 35px;
+		line-height: 35px;
+		margin-bottom: 15px;
+	}
+	.juanit-slider-nine .juanit-slider-item{
+		height: 415px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-sub-title{
+		letter-spacing: 0px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-title{
+		font-size: 42px;
+		line-height: 42px;
+		margin-bottom: 20px;
+	}
+	/*=== Homepage 01 ===*/ 
+	.about-one-leftbox{
+		padding: 200px 0;
+	}
+	.juanit-ihbox-style-12 .juanit-ihbox-headingicon{
+		padding: 20px 30px;
+	}
+	.juanit-ihbox-style-12 .juanit-ihbox-icon-wrapper,
+	.juanit-ihbox-style-12 .juanit-ihbox-svg-wrapper,
+	.juanit-ihbox-style-12 .juanit-ihbox-icon-type-text{
+		font-size: 60px;
+		line-height: 60px;
+	}
+	.service-one{
+		padding: 90px 0px 50px 0px;
+	}
+	.juanit-service-style-2 .juanit-content-box{
+		left: 15px
+	}
+	.juanit-element-service-style-2 .juanit-service-highlight h2{
+		font-size: 70px;
+		top: -40px;
+	}
+	.service-one .juanit-service-highlight h2{
+		font-size: 70px;
+        top: -40px;
+	}
+	.juanit-service-text{
+		padding: 0;
+	}
+	.ihbox-one-img-col .ihbox-imgbox{
+		padding: 15px 35px 15px 0px;
+	}
+	.juanit-marquee-effect-style-1 .juanit-element-title{
+		font-size: 50px;
+		line-height: 60px!important;
+	}
+	.juanit-marquee-effect-style-1 .juanit-tag-wrapper{
+		padding-left: 70px;
+		margin-left: 30px;
+	}
+	.juanit-marquee-effect-style-1 .juanit-tag-wrapper::before{
+		font-size: 40px;
+		line-height: 50px;
+	}
+	.portfolio-one{
+		margin-top: 0;
+		padding: 50px 0px 30px 0px;
+	}
+	.juanit-portfolio-style-3 .juanit-portfolio-title{
+		font-size: 24px;
+		line-height: 30px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juanit-ptable-col{
+		margin-bottom: 30px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juaniinfotech-ptable-frequency{
+		margin-bottom: 5px;
+	}
+	.pricing-one-rightbox{
+		padding: 30px 30px 0px 15px;
+	}
+	.testimonial-one{
+		padding-top: 60px;
+	}
+	.juanit-testimonial-style-1 .juanit-box-content-wrap{
+		border-radius: 30px;
+		padding: 30px;
+	}
+	.juanit-testimonial-style-1 .juanit-box-content-wrap::before{
+		clip-path:unset;
+		border-radius: 30px;
+	}
+	.testimonial-one .juanit-testimonialbox-left:before{
+		position: unset;
+		content: unset;
+	}
+	.juanit-testimonial-style-1 .juanit-box-content-wrap{
+		border-radius: 30px;
+		padding: 30px;
+	}
+	.juanit-testimonial-style-1 .juanit-box-content-wrap::before{
+		clip-path:unset;
+		border-radius: 30px;
+	}
+	.juanit-heading-subheading-style-1 .juanit-title{
+		font-size: 25px;
+		line-height: 35px;
+	}
+	.blog-btn{
+		text-align: start;
+		margin-bottom: 50px;
+	}
+	.juanit-blog-style-3 .juaniinfotech-box-content{
+		padding: 30px 80px 30px 30px;
+	}
+	/*=== Homepage 02 ===*/ 
+	.juanit-ihbox-style-7 .juanit-element-title{
+		font-size: 20px;
+		line-height: 24px;
+	}
+	.juanit-ihbox-style-11 .juanit-ihbox-icon-type-text{
+		font-size: 40px;
+		line-height: 50px;
+	}
+	.juanit-ihbox-style-11 .juanit-ihbox-headingicon{
+		padding: 30px;
+	}
+	.marquee-two{
+		padding: 40px 0px 40px 0px;
+	}
+	.accordion-two-rightbox .chair-img{
+		display: none;
+	}
+	.accordion-two-rightbox .sofa-img{
+		top: 0;
+	}
+	.accordion-two-rightbox {
+        margin: 40px 30px 0px 30px;
+    }
+	.process-section-two{
+		padding: 80px 0px 50px 0px;
+	}
+	.juanit-ih-highlight h2 {
+        top: -30px;
+        font-size: 70px;
+        line-height: 70px;
+    }
+	.juanit-ihbox-style-4 .juanit-ihbox-headingicon {
+		display: block;
+	}
+	.testimonial-two{
+		padding: 60px 0px 60px 0px;
+	}
+	.juanit-testimonial-style-2 .juaniinfotech-box-content::before{
+		font-size: 40px;
+		line-height: 55px;
+	}
+	.testimonial-two .ihbox-style-area{
+		display: none;
+	}
+	.client-two-area {
+        margin-top: 50px;
+    }
+	.juanit-blog-style-1 .juaniinfotech-box-content .juanit-blog-btn{
+		top: 10px;
+		right: 10px;
+	}
+	/*=== Homepage 03 ===*/ 
+	.client-three{
+		padding: 30px 0px 30px 0px;
+	}
+	.juanit-ihbox-style-1 .juanit-ihbox-svg-wrapper,
+	.juanit-ihbox-style-1 .juanit-ihbox-icon-wrapper,
+	.juanit-ihbox-style-1 .juanit-element-title{
+		font-size: 18px;
+		line-height: 20px;
+	}
+	.about-three-img2,
+	.portfolio-three-slider .swiper-pagination-bullets,
+	.testimonial-three-main .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.service-three .juanit-servicebox-right{
+		padding: 0 20px 0 20px;
+	}
+	.service-three .service-arrow,
+	.team-six-swiper-arrow{
+		display: none !important;
+	}
+	.juanit-service-style-3 .juanit-content-box{
+		left: 15px
+	}
+	.juanit-tab{
+		display: block;
+	}
+	.juanit-tab .nav .nav-item a{
+		width: 100%;
+	}
+	.juanit-tab .tab-content{
+		padding-left: 0;
+	}
+	.ihbox-section-three{
+		padding-bottom: 50px;
+	}
+	.ihbox-section-three .heading-area .juanit-heading h2{
+		letter-spacing: -1px;
+	}
+	.ihbox-section-three .juanit-col-20:nth-child(2),
+	.ihbox-section-three .juanit-col-20:nth-child(3){
+		padding-top: 20px;
+	}
+	.before-after-left-area{
+		padding: 60px 30px 60px 30px;
+	}
+	.before-after-left-area .col-md-6:nth-child(2) .juaniinfotech-ele-fid-style-1{
+		padding-top: 30px;
+	}
+	.twentytwenty-container img, 
+	.twentytwenty-container {
+        height: 400px !important;
+        object-fit: cover;
+    }
+	.portfolio-three-slider.swiper-slider[data-dots="true"],
+	.testimonial-three-main .swiper-slider[data-dots="true"]{
+		padding-bottom: 0;
+	}
+	.about-us-three-sec{
+		padding-bottom: 20px;
+	}
+	.testimonial-three-bg{
+		padding: 170px 0;
+	}
+	.testimonial-three-main{
+		padding: 60px 30px 60px 30px;
+	}
+	/*=== Homepage 04 ===*/ 
+	.about-four-lamp-img{
+		display: none;
+	}
+	.frame-clock-img{
+		margin: 0px 30px 30px 0px;
+	}
+	.home4-about-02-img{
+		margin: 0;
+	}
+	.juanit-service-style-4 .juanit-content-box{
+		left: 15px
+	}
+	.juanit-element-service-style-4 .juanit-service-highlight h2{
+		font-size: 70px;
+		top: -40px;
+	}
+	.service-four-swiper-arrow{
+		display: none !important;
+	}
+	.service-section-four{
+		padding: 60px 0 50px 0;
+	}
+	.ihbox-section-four .juanit-col-20:nth-child(2),
+	.ihbox-section-four .juanit-col-20:nth-child(3),
+	.ihbox-five .juanit-col-20:nth-child(2),
+	.ihbox-five .juanit-col-20:nth-child(3),
+	.ihbox-sec-six .juanit-col-20:nth-child(2),
+	.ihbox-sec-six .juanit-col-20:nth-child(3){
+		padding-top: 20px;
+	}
+	.ihbox-style-10-bg-area{
+		padding: 60px 30px;
+	}
+	.juanit-ihbox-style-20 .juanit-element-title {
+        font-size: 16px;
+        line-height: 26px;
+    }
+	.juanit-ihbox-style-20 .juanit-ihbox-headingicon{
+		padding: 14px 20px;
+	}
+	.juanit-ihbox-style-20 .juanit-ihbox-svg-wrapper,
+	.juanit-ihbox-style-20 .juanit-ihbox-icon-wrapper{
+		font-size: 22px;
+		line-height: 22px;
+	}
+	.juanit-ihbox-style-20 .juanit-element-title{
+		font-size: 16px;
+		line-height: 26px;
+	}
+	.juanit-testimonial-style-4 .juaniinfotech-post-item{
+		padding: 50px 30px 90px;
+	}
+	.juanit-testimonial-style-4 .juaniinfotech-post-item::before{
+		font-size: 100px;
+		line-height: 100px;
+	}
+	.testimonial-four-rightbox .ihbox-style-2-area{
+		padding-top: 20px;
+		margin-top: 60px;
+	}
+	/*=== Homepage 05 ===*/ 
+	.service-section-five{
+		padding: 60px 0 0 0;
+	}
+	.service-section-five .container{
+		padding-right: 30px;
+	}
+	.service-five-arrow{
+		display: none !important;
+	}
+	.service-five-right-col{
+		padding-top: 0;
+	}
+	.juanit-element-portfolio-style-4 .juanit-hover-image-faded .swiper-slide img{
+		height: 500px;
+	}
+	.about-five-left-box{
+		padding: 285px 0;
+	}
+	.about-five-left-box .ihbox-style-area{
+		right: -107px;
+	}
+	.about-five-content{
+		padding: 0;
+	}
+	.juanit-static-box-style-1 .juanit-content-box{
+		padding: 30px
+	}
+	.about-us-five-bg{
+		padding: 60px 30px 80px 15px;
+	}
+	.about-us-five-bg .juanit-heading-subheading{
+		text-align: center;
+	}
+	.about-us-five-bg .juanit-heading-subheading .juanit-title{
+		font-size: 25px;
+		line-height: 35px;
+	}
+	.about-us-five-bg .ihbox-style-area{
+		bottom: -8px;
+		display: block;
+		right: 50%;
+		transform: translateX(50%);
+	}
+	.pricing-five-head-area{
+		padding: 60px 0px 60px 0px;
+	}
+	.pricing-five-area{
+		padding: 0 0 30px 0;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juaniinfotech-ptable-frequency{
+		margin-bottom: 5px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-pricing-table-box{
+		flex-direction: column;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-head-wrap{
+		border-right: none;
+		border-bottom: 1px solid rgba(var(--juanit-blackish-color-rgb), 0.1);
+		padding: 0 20px 25px;
+		margin: 0 0 30px;
+		width: 100%;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juaniinfotech-ptable-heading{
+		margin-bottom: 10px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-ptable-lines-w{
+		grid-column-gap: 10px;
+	}
+	.testimonial-five-left-box{
+		padding: 170px 0;
+	}
+	.testimonial-five-right-box{
+		padding: 60px 30px;
+	}
+	.ihbox-six-right-area{
+		padding-bottom: 40px;
+	}
+	.ihbox-six-right-area .juanit-miconheading-style-19:nth-child(even) .juanit-ihbox-style-19 .juanit-ihbox-box{
+		background-color: transparent;
+	}
+	.ihbox-six-right-area .juanit-miconheading-style-19:nth-child(odd) .juanit-ihbox-style-19 .juanit-ihbox-box{
+		background-color: var(--juanit-light-color);
+	}
+	/*=== Homepage 06 ===*/ 
+	.about-six-img{
+		padding-right: 30px;
+	}
+	.ihbox-six-left-area {
+        padding: 60px 0px 0px 15px;
+    }
+	.pf-six-header-area{
+		padding: 50px 30px 1px 30px;
+	}
+	.ihbox-sec-six{
+		padding: 60px 0 40px 0;
+	}
+	.testimonial-six-bg{
+		padding: 60px 15px 60px 0;
+	}
+	.testimonial-five-right-box .swiper-horizontal>.swiper-pagination-bullets{
+		display: none;
+	}
+	.pricing-six-rightbox{
+		padding-top: 0;
+	}
+	/*=== Homepage 07 ===*/
+	.service-section-seven{
+		padding: 20px 30px 60px 30px;
+	}
+	.juanit-tab.style-2 .nav-tabs{
+		display: block;
+	}
+	.juanit-tab.style-2 .nav-tabs .nav-item a{
+		justify-content: center;
+	}
+	.juanit-tab.style-2 .juanit-tab-inner-content{
+		padding: 15px 15px 110px;
+	}
+	.portfolio-section-seven{
+		padding: 40px 0px 0px 0px;
+	}
+	.portfolio-section-seven .juanit-portfolio-heading-wrapper{
+		margin-top: 30px;
+		height: 390px;
+	}
+	.offer-area-bg{
+		padding: 60px 20px 80px 20px;
+	}
+	.offer-area-bg .juanit-heading-subheading{
+		text-align: center;
+	}
+	.offer-area-bg .juanit-heading-subheading .juanit-title{
+		font-size: 25px;
+		line-height: 35px;
+	}
+	.offer-area-bg .ihbox-style-area{
+		top: 100%;
+		right: 50%;
+		transform: translateX(50%);
+		margin-top: -66px;
+	}
+	.testimonial-seven-right-box .swiper-slider{
+		padding-bottom: 0;
+	}
+	.testimonial-seven-bg{
+		padding: 60px 15px 60px 15px;
+	}
+	.testimonial-seven-right-box{
+		padding: 60px 0 0 0;
+	}
+	.testimonial-seven-right-box .ihbox-style-area,
+	.testimonial-seven-right-box .swiper-buttons{
+		display: none;
+	}
+	.about-us-section-seven .juanit-heading-subheading{
+		padding-bottom: 15px;
+	}
+	.about-us-section-seven .juanit-btn-style-text{
+		right: 40px;
+	}
+	/*=== Homepage 08 ===*/ 
+	.ihbox-eight-left-bg{
+		padding: 180px 0;
+	}
+	.about-eight-left-box{
+		padding-left: 0;
+	}
+	.about-eight-left-box .about-img-first{
+		width: 100%;
+	}
+	.about-eight-left-box .about-img-second{
+		display: none;
+	}
+	.portfolio-section-eight{
+		padding: 60px 30px;
+	}
+	.before-after-section-eight{
+		padding: 40px 0 50px 0;
+	}
+	.before-after-eight-left-box,
+	.before-after-eight-left-top{
+		padding-left: 0;
+	}
+	.before-after-eight-left-top .juanit-col1{
+		margin-bottom: 20px;
+	}
+	.before-after-eight-left-top .twenty20{
+		margin-right: 0;
+	}
+	.before-after-eight-left-top .juanit-col2,
+	.before-after-eight-left-top .juanit-col3,
+	.before-after-eight-left-bottom .juanit-col1,
+	.before-after-eight-left-bottom .juanit-col2{
+		width: 50%;
+	}
+	.before-after-eight-left-top .before-after-img-1,
+	.before-after-eight-left-top .before-after-img-2,
+	.before-after-eight-left-bottom .before-after-img-3,
+	.before-after-eight-left-bottom .before-after-img-4{
+		padding: 140px 0;
+	}
+	.before-after-eight-left-bottom .twenty20{
+		margin-left: 0;
+	}
+	.before-after-eight-left-bottom .juanit-col3{
+		margin-top: 20px;
+	}
+	.testimonial-eight-left-box{
+		padding: 60px 0px 60px 0px;
+	}
+	.testimonial-eight-left-box .ihbox-style-area{
+		margin-top: 50px;
+		padding-top: 30px;
+	}
+	.juanit-testimonial-style-9 .juanit-box-content-wrap{
+		border-radius: 30px;
+		padding: 30px;
+	}
+	.juanit-element-testimonial-style-9 .juanit-vertical-scroller-wrapper{
+		height: 100% !important;
+	}
+	.juanit-element-testimonial-style-9 .juanit-vertical-scroller-wrapper.swiper-vertical > .swiper-wrapper{
+		transform: none !important;
+		transition-duration: unset !important;
+	}
+	.juanit-element-testimonial-style-9 .juanit-vertical-scroller-wrapper .juanit-ele{
+		height: 100% !important;
+	}
+	.juanit-element-testimonial-style-9 .juanit-vertical-scroller-wrapper::after,
+	.juanit-element-testimonial-style-9 .juanit-vertical-scroller-wrapper::before{
+		display: none;
+	}
+	/*=== Homepage 09 ===*/ 
+	.about-section-nine{
+		padding: 60px 0 0 0;
+	}
+	.service-nine-left-box{
+		padding: 50px 0 0 0;
+	}
+	.service-nine-left-box .ihbox-style-18-area,
+	.service-nine-left-box .ihbox-style-23-area{
+		display: none;
+	}
+	.service-nine-right-box{
+		margin-top: 30px;
+	}
+	.juanit-service-style-7 .juanit-content-box{
+		left: 15px
+	}
+	.fid-section-nine{
+		padding: 0 15px 50px 15px;
+	}
+	.about-us-nine-bg{
+		padding: 60px 30px;
+	}
+	.about-us-nine-bg .about-us-content{
+		padding: 30px;
+	}
+	.testimonial-section-nine{
+		padding: 60px 0 50px 0;
+	}
+	.juanit-testimonial-style-8 .juaniinfotech-testimonial-text{
+		padding-bottom: 15px;
+		padding-top: 25px;
+	}
+	.juanit-testimonial-style-8 .juanit-box-content-wrap{
+		padding: 100px 30px 30px;
+	}
+	.juanit-testimonial-style-8 .juaniinfotech-box-author{
+		flex-direction: column;
+		text-align: center;
+	}
+	.juanit-testimonial-style-8 .juaniinfotech-post-item{
+		text-align: center;
+	}
+	.juanit-testimonial-style-8 .juanit-featured-wrapper{
+		margin: 0 0 10px;
+	}
+	.juanit-testimonial-style-8 .juaniinfotech-box-star-ratings{
+		font-size: 15px;
+		line-height: 15px;
+	}
+	.juanit-testimonial-style-8 .juaniinfotech-post-item::after{
+		top: 30px;
+		right: 50%;
+		-webkit-transform: translateX(50%);
+		-ms-transform: translateX(50%);
+		-moz-transform: translateX(50%);
+		-o-transform: translateX(50%);
+		transform: translateX(50%);
+		z-index: 2;
+	}
+	/*=== Team Single Details ===*/ 
+	.juanit-team-single-info .juanit-sticky-col{
+		padding-top: 60px;
+	}
+	.team-single .text-editor-box .col-md-4,
+	.team-single .text-editor-box .col-md-8{
+		width: 100%;
+	}
+	.team-single .text-editor-box .col-md-4 h6{
+		margin-bottom: 10px;
+	}
+	.team-single .juanit-entry-content .list-group li:first-child{
+		margin-left: 0;
+	}
+	.team-single .team-progress{
+		margin-top: 10px;
+	}
+	.team-single .juanit-heading .juanit-title{
+		font-size: 30px;
+        line-height: 35px;
+        letter-spacing: -1px;
+	}
+	.team-single .comment-respond{
+		margin-top: 40px;
+		padding: 50px 30px 40px 30px;
+	}
+	/*=== Service Detail ===*/	
+	.site-content{
+		padding: 60px 0 60px 0;
+	}
+	.service-details .juanit-heading .juanit-title,
+	.portfolio-single .juanit-heading .juanit-title,
+	.blog-details .juanit-entry-content h3,
+	.contact-us-bg .juanit-heading .juanit-title{
+		font-size: 30px;
+        line-height: 35px;
+        letter-spacing: -1px;
+	}
+	/*=== Portfolio Detail ===*/
+	.portfolio-single .juanit-portfolio-lines-wrapper ul{
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.portfolio-single .ihbox-style-area .col-xl-3:not(:last-child) .juanit-ihbox-style-14{
+		border-bottom: 1px solid #DDDDDD;
+	}
+	.portfolio-single .pf-img-box .first-img ,
+	.portfolio-single .pf-img-box .third-img {
+		padding-bottom: 20px;
+	}
+	.portfolio-single .ihbox-style-15-area{
+		margin-top: 20px;
+	}
+	.post-navigation .nav-links{
+		display: block;
+	}
+	.post-navigation .nav-previous,
+	.post-navigation .nav-next,
+	.post-navigation .nav-links a{
+		width: 100%;
+	}
+	.post-navigation .nav-links .juanit-post-nav-wrapper{
+		margin: 0 15px;
+	}
+	.post-navigation .nav-links .nav-title{
+		font-size: 16px;
+		line-height: 22px;
+	}
+	/*=== Blog Classic ===*/ 
+	.blog-classic-content .site-content > .container,
+	.blog-details > .container{
+		padding: 0 30px;
+	}
+	/*=== Contact Us ===*/ 
+	.contact-form-area{
+		padding: 30px;
+	}
+	/*=== Footer ===*/ 
+	.site-footer .widget{
+		padding-top: 40px;
+	}
+	.juanit-footer-big-area{
+		padding-bottom: 35px;
+	}
+	.footer-style-1 .juanit-footer-big-area-wrapper,
+	.footer-style-1 .juanit-footer-right-social{
+		text-align: center;
+	}
+	.footer-style-1 .juanit-footer-right{
+		padding: 20px 0;
+	}
+	.footer-style-2 .juanit-footer-widget-area{
+		padding-bottom: 35px;
+	}
+	.footer-style-2 .widget{
+		padding-top: 30px;
+	}
+	.footer-style-2 .juanit-footer-big-area{
+		padding: 10px 30px 20px;
+	}
+	.footer-style-2 .juanit-footer-text-inner .row{
+		flex-direction: column-reverse;
+	}
+	.footer-style-2 .juanit-footer-copyright-text-area,
+	.footer-style-2 .juanit-footer-social-area ul{
+		text-align: center;
+		margin: 8px 0;
+	}
+	.footer-style-3{
+		padding: 30px 0 0 0;
+	}
+	.footer-style-3 .juanit-newsletter h3{
+		font-size: 30px;
+        line-height: 40px;
+	}
+	.footer-style-3 .juanit-footer-widget-area{
+		padding-bottom: 40px;
+	}
+	.footer-style-3 .juanit-footer-text-inner .row{
+		flex-direction: column-reverse;
+	}
+	.footer-style-3 .juanit-footer-menu-area{
+		float: none;
+	}
+	.footer-style-3 .juanit-footer-copyright-text-area,
+	.footer-style-3 .juanit-footer-menu-area{
+		text-align: center;
+        margin: 8px 0;
+	}
+	.footer-style-3 .juanit-footer-menu-area .juanit-footer-menu{
+		display: block;
+	}
+	.footer-style-3 .juanit-footer-menu-area .juanit-footer-menu li:not(:first-child):before{
+		display: none;
+	}
+}
+
+@media(max-width:575px) {
+	/*=== Section-Title ===*/
+	.juanit-heading-subheading .juanit-title{
+		font-size: 30px;
+		line-height: 36px;
+		letter-spacing: -.25px;
+	}
+	.juanit-heading-subheading-style-1 .juanit-title{
+		letter-spacing: -.25px;
+	}
+	/*=== Title-Bar ===*/
+	.juanit-title-bar-wrapper, 
+	.juanit-title-bar-content{
+		min-height: 350px;
+	}
+	.juanit-title-bar-content .juanit-tbar-title{
+		font-size: 30px;
+		line-height: 40px;
+	}
+	/*=== Banner Slider ===*/ 
+	.juanit-slider-one .juanit-slider-item{
+		height: 550px;
+	}
+	.juanit-slider-one .juanit-title{
+		font-size: 44px;
+		line-height: 44px;
+	}
+	.juanit-slider-one .juanit-btn-outline{
+		font-size: 14px;
+		line-height: 22px;
+		padding: 10px 25px;
+	}
+	.juanit-slider-one .juanit-btn-outline:after,
+	.juanit-slider-six .juanit-button-wrap .juanit-btn:after{
+		width: 43px;
+		height: 43px;
+		line-height: 43px;
+	}
+	.juanit-slider-six .juanit-button-wrap .juanit-btn{
+		font-size: 14px;
+		padding: 10px 25px;
+	}
+	/*=== Homepage 01 ===*/ 
+	.juanit-ihbox-style-5 .juanit-ihbox-box{
+		flex-direction:column;
+		align-items: flex-start!important
+	}
+	.juaniinfotech-ele-fid-style-2 .juanit-fid-inner{
+		font-size: 60px;
+		line-height: 70px;
+	}
+	.juanit-service-style-2 .juanit-content-box{
+		padding:0;
+		bottom: 0
+	}
+	.juanit-service-style-2 .juanit-service-title{
+		max-width: 100%;
+		font-size: 20px;
+		line-height: 26px;
+		margin-bottom: 20px
+	}
+	.juanit-ihbox-style-8 .juanit-ihbox-icon,
+	.juanit-ihbox-style-8 .juanit-ihbox-svg{
+		margin-right: 15px;
+	}
+	.juanit-ihbox-style-8 .juanit-ihbox-icon-wrapper,
+	.juanit-ihbox-style-8 .juanit-ihbox-svg-wrapper{
+		height: 80px;
+		width: 80px;
+	}
+	.juanit-ihbox-style-8 .juanit-element-title{
+		font-size: 20px;
+		line-height: 24px;
+	}
+	.juanit-ihbox-style-8 .juanit-ihbox-icon-wrapper i,
+	.juanit-ihbox-style-8 .juanit-icon-type-icon{
+		font-size: 30px;
+		line-height: 30px;
+	}
+	.juanit-portfolio-style-3 .juanit-portfolio-title{
+		font-size: 20px;
+		line-height: 24px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juanit-pricing-table-box{
+		padding: 40px 30px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juaniinfotech-ptable-heading{
+		font-size: 16px;
+		line-height: 22px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juaniinfotech-ptable-price{
+		font-size: 50px;
+		line-height: 50px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juaniinfotech-ptable-symbol{
+		font-size: 27px;
+		line-height: 28px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juanit-head-wrap{
+		padding-bottom: 18px;
+	}
+	.juaniinfotech-ele-ptable-style-1 .juanit-ptable-inner{
+		padding: 25px 0 15px;
+	}
+	.testimonial-one .swiper-buttons{
+		display: none;
+	}
+	.juanit-blog-style-3 .juanit-post-title{
+		font-size: 20px;
+		line-height: 30px;
+	}
+	.juanit-blog-style-3 .juanit-meta-line i{
+		font-size: 15px;
+		line-height: 15px;
+	}
+	.juanit-blog-style-2 .juaniinfotech-content-inner{
+		display: block !important;
+		text-align: center;
+	}
+	.juanit-blog-style-2 .juanit-featured-img-wrapper{
+		margin: 0 0 30px 0 !important;
+	}
+	.juanit-blog-style-2 .juanit-featured-wrapper img{
+		max-width: 100%;
+		height: 100%;
+	}
+	/*=== Homepage 02 ===*/ 
+	.juanit-ihbox-style-11 .juanit-ihbox-icon-type-text span{
+		font-size: 20px;
+		line-height: 26px;
+		margin-top: -5px;
+	}
+	.juanit-ihbox-style-11 .juanit-ihbox-icon-type-text{
+		font-size: 24px;
+		line-height: 30px;
+	}
+	.juanit-ihbox-style-11 .juanit-ihbox-headingicon{
+		padding: 15px;
+	}
+	.juanit-ihbox-style-11 .juanit-ihbox-icon-type-text span,
+	.juanit-ihbox-style-11 .juanit-element-title{
+		font-size: 14px;
+		line-height: 20px;
+	}
+	.juanit-service-style-1 .juaniinfotech-post-item .juanit-box-content-wrap{
+		padding: 10px 10px 40px;
+	}
+	.juanit-service-style-1 .juanit-service-title{
+		font-size: 20px;
+		line-height: 32px;
+	}
+	.juanit-testimonial-style-2 .juaniinfotech-box-content{
+		display: block;
+	}
+	.juanit-testimonial-style-2 .juaniinfotech-box-img{
+		background-image: none !important;
+	}
+	.juanit-testimonial-style-2 .juanit-featured-wrapper img,
+	.juanit-testimonial-style-2 .juanit-featured-wrapper{
+		width: 100%;
+	}
+	.juanit-testimonial-style-2 .juaniinfotech-box-content-inner{
+		padding: 30px 15px 15px;
+	}
+	.testimonial-two .swiper-buttons{
+		display: none;
+	}
+	.testimonial-two .swiper-slider{
+		padding: 0;
+	}
+	/*=== Homepage 03 ===*/
+	.juanit-service-style-3 .juanit-content-box{
+		padding: 0 !important;
+		bottom: 0
+	}
+	.juanit-service-style-3 .juanit-service-title{
+		max-width: 100%;
+		font-size: 20px;
+		line-height: 26px;
+		margin-bottom: 20px
+	}
+	.juanit-tab .juanit-tab-list h2{
+		font-size: 24px;
+        line-height: 30px;
+	}
+	/*=== Homepage 04 ===*/
+	.juanit-service-style-4 .juanit-content-box{
+		padding:0;
+		bottom: 0
+	}
+	.juanit-service-style-4 .juanit-service-title{
+		max-width: 100%;
+		font-size: 20px;
+		line-height: 26px;
+		margin-bottom: 20px
+	}
+	.juanit-element-static-box-style-2 .juanit-static-box-title h5{
+		font-size: 20px;
+		line-height: 28px;
+	}
+	.juanit-element-static-box-style-2 .juanit-content-box{
+		padding: 0 25px;
+	}
+	.juanit-element-static-box-style-2 .juanit-active .juanit-content-box{
+		padding: 25px;
+	}
+	.juanit-element-static-box-style-2 .juanit-static-box-number{
+		margin: 10px 20px 0 0;
+	}
+	.juanit-element-static-box-style-2 .juanit-box-number{
+		font-size: 18px;
+		line-height: 18px;
+		width: 50px;
+		height: 50px;
+	}
+	.juanit-element-static-box-style-2 .swiper-static-slide-nav{
+		padding: 0 20px !important;
+	}
+	.juaniinfotech-ele-fid-style-5 .juanit-fid-inner{
+		font-size: 60px;
+		line-height: 70px;
+	}
+	.testimonial-four-spacing .swiper-buttons{
+		display: none;
+	}
+	.testimonial-four-box .testimonial-four-bg{
+		margin-left: 30px;
+	}
+	.testimonial-four-box .ihbox-style-area{
+		left: 30px;
+	}
+	.juanit-iconbox-20-new .juanit-ihbox-style-20 .juanit-ihbox-headingicon::before{
+		right: 91%;
+	}
+	.testimonial-four-spacing{
+		padding-left: 30px;
+	}
+	/*=== Homepage 05 ===*/
+	.juanit-static-box-style-1 .juanit-content-box .juanit-content-inner{
+		width: 100%
+	}
+	.juanit-static-box-style-1 .juanit-content-box .juanit-static-btn{
+		text-align: left;
+		padding-top: 20px
+	}
+	.juanit-static-box-style-1 .juanit-content-box .juanit-static-box-title{
+		font-size: 22px;
+		line-height: 26px
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-pricing-table-box{
+		padding: 40px 30px 80px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juaniinfotech-ptable-price{
+		font-size: 50px;
+		line-height: 50px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juaniinfotech-ptable-symbol{
+		font-size: 26px;
+		line-height: 26px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-ptable-lines-w{
+		display: block;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juaniinfotech-ptable-btn{
+		right: 35px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-ptable-inner{
+		padding: 0;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-head-wrap{
+		padding: 0 0 20px;
+		margin: 0 0 20px;
+	}
+	/*=== Homepage 06 ===*/
+	.juanit-ihbox-style-19 .juanit-ihbox-box{
+		padding: 50px 25px 25px;
+	}
+	.juanit-testimonial-style-6 .juanit-box-content-wrap{
+		padding: 80px 30px 45px;
+	}
+	.juanit-testimonial-style-6 .juaniinfotech-box-author{
+		flex-direction: column;
+		text-align: center;
+	}
+	.juanit-testimonial-style-6 .juaniinfotech-post-item{
+		text-align: center;
+	}
+	.juanit-testimonial-style-6 .juanit-featured-wrapper{
+		margin: 0 0 10px !important;
+	}
+	.juanit-testimonial-style-6 .juaniinfotech-testimonial-text{
+		font-size: 18px;
+		line-height: 28px;
+	}
+	.juanit-testimonial-style-6 .juaniinfotech-box-star-ratings{
+		font-size: 15px;
+		line-height: 15px;
+	}
+	.juanit-testimonial-style-6 .juanit-box-content-wrap::before{
+		mask: none;
+		-webkit-mask: none;
+	}
+	.juanit-testimonial-style-6 .juaniinfotech-post-item::before{
+		top: 15px;
+		right: 50%;
+		-webkit-transform: translateX(50%);
+		-ms-transform: translateX(50%);
+		-moz-transform: translateX(50%);
+		-o-transform: translateX(50%);
+		transform: translateX(50%);
+		z-index: 2;
+	}
+	/*=== Homepage 08 ===*/
+	.juanit-accordion-blackish-bg.juanit-accordion-style-1 .accordion-button,
+	.juanit-accordion-blackish-bg.juanit-accordion-style-1 .accordion-body{
+		padding-left: 30px;
+		padding-right: 30px;
+	}
+	.juanit-ihbox-style-25 .juanit-element-title{
+		font-size: 100px;
+	}
+	.juanit-ihbox-style-25 .juanit-element-subtitle{
+		margin-bottom: 40px;
+	}
+	.ihbox-eight-slider-box .swiper-buttons{
+		display: none;
+	}
+	.juanit-ihbox-style-8-new .juanit-ihbox-style-8 .juanit-ihbox-box{
+		flex-direction: column;
+	}
+	.juanit-ihbox-style-8-new .juanit-ihbox-style-8 .juanit-ihbox-box .juanit-ihbox-icon,
+	.juanit-ihbox-style-8-new .juanit-ihbox-style-8 .juanit-ihbox-box .juanit-ihbox-svg{
+		margin: 0 0 30px !important;
+	}
+	.juaniinfotech-ele-fid-style-6 .juanit-fid-inner{
+		font-size: 60px;
+		line-height: 70px;
+	}
+	.juanit-fid-style-6-new .juaniinfotech-ele-fid-style-6 .juanit-fid span{
+		margin-left: -18px;
+	}
+	.juanit-blog-style-5 .juanit-post-title{
+		margin-bottom: 100px;
+	}
+	.juanit-element-blog-style-5 .juanit-blog-group-left .juanit-content-wrapper{
+		left: 30px;
+		right: 30px;
+	}
+	.juanit-blog-style-5 .juaniinfotech-box-content{
+		padding: 30px 30px 20px;
+	}
+	/*=== Homepage 09 ===*/
+	.juanit-ihbox-style-22 .juanit-ihbox-icon,
+	.juanit-ihbox-style-22 .juanit-ihbox-svg{
+		margin-right: 15px;
+	}
+	.juanit-service-style-7 .juanit-content-box{
+		padding:0;
+		bottom: 0
+	}
+	.juanit-service-style-7 .juanit-service-title{
+		max-width: 100%;
+		font-size: 20px;
+		line-height: 26px;
+		margin-bottom: 20px
+	}
+	.juanit-element-static-box-style-4 .juanit-static-title-desc-inner{
+		padding: 20px;
+	}
+	.juanit-element-static-box-style-4 .swiper-static-slide-nav{
+		padding: 20px 0 0 15px;
+	}
+	.juanit-element-static-box-style-4 .juanit-hover-inner li:not(:last-child){
+		margin-right: 10px;
+	}
+	.juaniinfotech-ele-fid-style-8 .juanit-fid-inner{
+		font-size: 60px;
+		line-height: 70px;
+	}
+	.juanit-fid-text-style-normal .juaniinfotech-ele-fid-style-8 .juanit-fid-before span,
+	.juanit-fid-text-style-normal .juaniinfotech-ele-fid-style-8 .juanit-fid span{
+		font-size: 40px;
+	}
+	.juaniinfotech-ele-fid-style-8 .juanit-fid span{
+		margin-left: -15px;
+	}
+	.juanit-fid-text-style-normal .juaniinfotech-ele-fid-style-8 .juanit-fid span{
+		margin-left: -10px;
+	}
+	/*=== About Us ===*/
+	.about-us .process-section-two{
+		padding-top: 50px;
+	}
+	/*=== Team Single Details ===*/
+	.team-single .juanit-team-detail-inner{
+		padding: 45px 25px 70px;
+	}
+	.juanit-ihbox-style-13 .juanit-element-heading,
+	.juanit-ihbox-style-13 .juanit-element-title{
+		font-size: 16px;
+		line-height: 22px;
+	}
+	/*=== Service Details ===*/
+	.widget.juanit-service-ad .juanit-service-ads{
+		padding: 60px 30px 50px;
+	}
+	.juanit-service-ads .juanit-ads-subtitle{
+		font-size: 22px;
+        line-height: 30px;
+	}
+	.juanit-service-ads .juanit-ads-title{
+		font-size: 22px;
+        line-height: 30px;
+	}
+	/*=== Portfolio Detail ===*/
+	.portfolio-single .juanit-short-description h3{
+		font-size: 40px;
+        line-height: 40px;
+	}
+	.portfolio-single .juanit-portfolio-lines-wrapper ul{
+		display: block;
+	}
+	.portfolio-single .juanit-portfolio-lines-wrapper ul li:not(:last-child):after{
+		display: none;
+	}
+	.juanit-single-project-details-list{
+		padding: 40px;
+	}
+	.juanit-ihbox-style-15 .juanit-ihbox-svg-wrapper,
+	.juanit-ihbox-style-15 .juanit-ihbox-icon-wrapper:not(.juanit-ihbox-icon-type-image){
+		font-size: 70px;
+		line-height: 70px;
+		top: 0px;
+	}
+	.juanit-ihbox-style-15 .juanit-ihbox-contents{
+		padding: 40px 0 0 !important;
+	}
+	.juanit-ihbox-style-15 .juanit-heading-desc{
+		font-size: 18px;
+		line-height: 26px;
+	}
+	/*=== Blog Classic ===*/
+	.blog-classic .juanit-post-title{
+		font-size: 26px;
+        line-height: 36px;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+	}
+	.blog-classic .juanit-blog-meta span.juanit-meta{
+		margin-right: 4px;
+	}
+	.post.blog-classic .juanit-meta-cat a{
+		padding: 2px 10px 0 10px;
+	}
+	.post.blog-classic .juanit-blog-meta-top .juanit-meta i{
+		font-size: 15px;
+	}
+	/*=== Blog Details ===*/ 
+	.blog-details .juanit-entry-content blockquote{
+		padding: 30px 0 0;
+        font-size: 18px;
+        line-height: 28px;
+	}
+	.blog-details .juanit-entry-content blockquote:before{
+		font-size: 90px;
+        line-height: 90px;
+	}
+	.blog-details .juanit-blog-meta-bottom-left{
+		text-align: center;
+	}
+	.post-navigation .nav-next{
+		margin-top: 25px;
+	}
+	.blog-details .juanit-author-box{
+		display: block;
+        padding: 40px 30px;
+	}
+	.blog-details .juanit-author-image img{
+		margin: auto;
+	}
+	.blog-details .juanit-author-content{
+		margin-top: 20px;
+        padding: 0;
+        text-align: center;
+	}
+	.blog-details .juanit-author-content .juanit-text{
+		font-size: 16px;
+        line-height: 26px;
+	}
+	.comment-list .juanit-comment-avatar{
+		float: none;
+	}
+	.blog-details .juanit-comment-content{
+		margin-left: 0;
+        margin-top: 25px;
+	}
+	.comment-list .children{
+		margin-left: 10px;
+	}
+	.blog-details .comment-respond{
+		padding: 40px 30px;
+        margin-bottom: 0;
+	}
+	.blog-details .comment-respond .comment-reply-title{
+		font-size: 20px;
+        line-height: 30px;
+	}
+	/*=== Footer ===*/ 
+	.footer-style-2 .juanit-footer-email-button{
+		overflow: visible;
+	}
+	.footer-style-2 .juanit-footer-email-button input{
+		padding: 15px 15px 15px 20px;
+		width: 100%;
+	}
+	.footer-style-2 .juanit-newsletter button.juanit-btn{
+		position: relative;
+        left: 0;
+        right: auto;
+        top: 10px;
+		padding: 15px 30px;
+		width: 100%;
+	}
+	.footer-style-3 .juanit-newsletter .juanit-footer-email-button{
+		overflow: visible;
+	}
+	.footer-style-3 .juanit-newsletter input[type="email"]{
+		width: 100%;
+	}
+	.footer-style-3 .juanit-newsletter button{
+		position: relative;
+        left: 0;
+        right: auto;
+        top: 10px;
+		padding: 15px 30px;
+		width: auto;
+	}
+}
+@media (max-width: 500px){
+	.about-us-five-bg .ihbox-style-area{
+		display: none;
+	}
+}
+
+@media (max-width: 485px){
+	/*=== Header ===*/ 
+	.site-header .juanit-header-search-btn a{
+		display: none;
+	}
+	/*=== Banner Slider ===*/
+	.juanit-slider-one .juanit-title{
+		font-size: 32px;
+		line-height: 32px;
+	}
+	.juanit-slider-three .juanit-slider-item{
+		height: 350px;
+	}
+	.juanit-slider-three .juanit-title {
+        font-size: 31px;
+        line-height: 31px;
+    }
+	.juanit-slider-three .juanit-slider-content .juanit-desc,
+	.juanit-slider-three .juanit-button-wrap .juanit-btn:after,
+	.juanit-slider-four .juanit-slider-content .juanit-desc,
+	.juanit-slider-five .juanit-slider-content .juanit-desc{
+		display: none;
+	}
+	.juanit-slider-four .juanit-slider-item{
+		height: 300px;
+	}
+	.juanit-slider-four .juanit-title{
+		font-size: 35px;
+		line-height: 35px;
+		margin-bottom: 20px;
+	}
+	.juanit-slider-five .juanit-slider-content{
+		width: 260px;
+		padding: 30px 25px;
+	}
+	.juanit-slider-five .juanit-title{
+		font-size: 28px;
+		line-height: 28px;
+		margin-bottom: 20px;
+	}
+	.juanit-slider-six .juanit-slider-item{
+		padding: 80px 0 90px 0;
+	}
+	.juanit-slider-six .juanit-slider-content .juanit-title {
+        font-size: 43px;
+        line-height: 52px;
+    }
+	.juanit-slider-seven .juanit-slider-item{
+		height: 300px;
+	}
+	.juanit-slider-seven .juanit-slider-content .juanit-title{
+		font-size: 26px;
+		line-height: 26px;
+		margin-bottom: 15px;
+	}
+	.juanit-slider-eight .juanit-slider-item{
+		height: 345px;
+	}
+	.juanit-slider-eight .juanit-slider-content{
+		padding-top: 40px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title{
+		font-size: 43px;
+		line-height: 52px;
+	}
+	.juanit-slider-eight .juanit-slider-content .juanit-title-small{
+		font-size: 26px;
+		line-height: 26px;
+	}
+	.juanit-slider-nine .juanit-slider-item{
+		height: 345px;
+	}
+	.juanit-slider-nine .juanit-slider-content{
+		padding-top: 40px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-title{
+		font-size: 30px;
+		line-height: 30px;
+	}
+	.juanit-slider-nine .juanit-slider-content .juanit-sub-title{
+		margin-bottom: 10px;
+	}
+	/*=== Homepage 03 ===*/
+	.about-us-three-sec .single-img img{
+		width: 100%;
+	}
+	/*=== Homepage 07 ===*/
+	.offer-area-bg .ihbox-style-area{
+		display: none;
+	}
+	/*=== Team Single Details ===*/ 
+	.team-single .juanit-entry-content .list-group{
+		flex-wrap: wrap;
+	}
+	.team-single .juanit-entry-content .list-group li:last-child{
+		margin-left: 0;
+	}
+	/*=== Footer ===*/
+	.site-footer .sb-instagram .sbi-images{
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 479px){
+	.juanit-slider-two .juanit-slider-content{
+		text-align: center;
+	}
+	.juanit-slider-two .juanit-desc{
+		display: none;
+	}
+	.juanit-slider-two .juanit-title {
+        font-size: 45px;
+        line-height: 55px;
+    }
+	.juanit-slider-two .juanit-slider-content .juanit-button-wrap{
+		margin-top: 30px;
+	}
+}
+
+@media (max-width: 400px){
+	/*=== Homepage 02 ===*/
+	.juanit-ihbox-style-7 .juanit-icon-wrapper{
+		display: block !important;
+	}
+	.juanit-ihbox-style-7 .juanit-ihbox-icon, 
+	.juanit-ihbox-style-7 .juanit-ihbox-svg{
+		margin: 0 0 20px !important;
+	}
+	/*=== Homepage 04 ===*/
+	.juanit-ihbox-style-2 .juanit-ihbox-contents {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 375px){
+	/*=== Banner Slider ===*/ 
+	.juanit-slider-one .juanit-title{
+		font-size: 29px;
+		line-height: 29px;
+	}
+	.juanit-slider-two .juanit-sub-title {
+		font-size: 23px;
+		line-height: 31px;
+    }
+	.juanit-slider-two .juanit-title{
+		font-size: 39px;
+		line-height: 47px;
+	}
+	.juanit-slider-three .juanit-slider-content{
+		width: 275px;
+	}
+	.juanit-slider-three .juanit-title {
+        font-size: 28px;
+        line-height: 28px;
+    }
+	.juanit-slider-five .juanit-slider-item{
+		height: 350px;
+	}
+	/*=== Homepage 03 ===*/ 
+	.about-us-three-sec .single-img img{
+		width: 100%;
+	}
+	/*=== Homepage 04 ===*/ 
+	.testimonial-four-box .juanit-ihbox-style-20 .juanit-ihbox-icon{
+		margin-left: 10px;
+	}
+	.testimonial-four-box .juanit-ihbox-style-20 .juanit-ihbox-icon-wrapper{
+		font-size: 20px;
+		line-height: 20px;
+	}
+	.testimonial-four-box .juanit-ihbox-style-20 .juanit-element-title{
+		font-size: 14px;
+		line-height: 24px;
+	}
+}
+
+@media (max-width: 1024px) and (min-width: 768px){
+	/*=== Homepage 03 ===*/
+	.ihbox-section-three .juanit-col-20:nth-child(1),
+	.ihbox-section-three .juanit-col-20:nth-child(2),
+	.ihbox-section-three .juanit-col-20:nth-child(3),
+	.ihbox-section-four .juanit-col-20:nth-child(1),
+	.ihbox-section-four .juanit-col-20:nth-child(2),
+	.ihbox-section-four .juanit-col-20:nth-child(3),
+	.ihbox-five .juanit-col-20:nth-child(1),
+	.ihbox-five .juanit-col-20:nth-child(2),
+	.ihbox-five .juanit-col-20:nth-child(3),
+	.ihbox-sec-six .juanit-col-20:nth-child(1),
+	.ihbox-sec-six .juanit-col-20:nth-child(2),
+	.ihbox-sec-six .juanit-col-20:nth-child(3){
+		width: 33%;
+	}
+	.ihbox-section-three .juanit-col-20:nth-child(4),
+	.ihbox-section-three .juanit-col-20:last-child,
+	.ihbox-section-four .juanit-col-20:nth-child(4),
+	.ihbox-section-four .juanit-col-20:last-child,
+	.ihbox-five .juanit-col-20:nth-child(4),
+	.ihbox-five .juanit-col-20:last-child,
+	.ihbox-sec-six .juanit-col-20:nth-child(4),
+	.ihbox-sec-six .juanit-col-20:last-child{
+		width: 50%;
+	}
+	/*=== Homepage 08 ===*/
+	.juanit-column.testimonial-eight-col-2,
+	.juanit-column.testimonial-eight-col-3{
+		width: 60%;
+	}
+	/*=== Team Single Details ===*/
+	.team-single .text-editor-box .col-md-4{
+		width: 20%;
+	}
+	.team-single .text-editor-box .col-md-8{
+		width: 80%;
+	}
+	/*=== Portfolio Detail ===*/
+	.portfolio-single .ihbox-style-area .col-xl-3:nth-child(2) .juanit-ihbox-style-14{
+		border-width: 0 0 1px 1px;
+		border-style: solid;
+		border-color: #DDDDDD;
+	}	
+	.portfolio-single .ihbox-style-area .col-xl-3:nth-child(3) .juanit-ihbox-style-14{
+		border-width: 1px 1px 0px 0px;
+		border-style: solid;
+		border-color: #DDDDDD;
+	}	
+}
+
+@media (max-width: 1024px) and (min-width: 576px){
+	.juanit-column-four .juanit-team-style-2 .juaniinfotech-box-content{
+		padding: 30px 15px;
+	}
+	.juanit-column-four .juanit-team-style-2 .juaniinfotech-box-team-position{
+		font-size: 14px;
+	}
+}
+
+/********** Min Start **********/
+
+@media (min-width: 1400px){
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1200px;
+    }
+}
+
+@media (min-width: 1367px){
+	/*=== Homepage 01 ===*/
+	.video-section-one .juanit-bg-overlay{
+		background-attachment: fixed;
+	}
+}
+
+@media (min-width: 1201px){
+	.container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1394px;
+    }
+	/*=== Header ===*/
+	.site-navigation ul.navigation > li > a{
+		height: 100px;
+		line-height: 100px;
+		float: left;
+		min-height: 1px;
+		vertical-align: top;
+		position: relative;
+		margin: 0 20px;
+	}	
+	.site-navigation ul.navigation > li.active > a,
+	.site-navigation ul.navigation > li > a:hover{
+		color: var(--juanit-global-color);
+   	}
+	.main-menu .navigation > li > ul , .main-menu .navigation > li > ul > li > ul {
+		min-width: 250px;
+		position: absolute;
+		padding: 8px 0;
+		top: 100%;
+		left: 0px;
+		border-radius: 10px;
+		z-index: 100;
+		visibility: hidden;
+		border-top: 3px solid var(--juanit-global-color);
+		background-color: #ffffff;
+		opacity: 0;
+		-webkit-box-shadow: 0 0 60px 0 rgb(53 57 69 / 15%);
+		-moz-box-shadow: 0 0 60px 0 rgba(53, 57, 69, 0.15);
+		-ms-box-shadow: 0 0 60px 0 rgba(53, 57, 69, 0.15);
+		-o-box-shadow: 0 0 60px 0 rgba(53, 57, 69, 0.15);
+		box-shadow: 0 0 60px 0 rgb(53 57 69 / 15%);
+		-webkit-transition: all 300ms linear 0ms;
+		-khtml-transition: all 300ms linear 0ms;
+		-moz-transition: all 300ms linear 0ms;
+		-ms-transition: all 300ms linear 0ms;
+		-o-transition: all 300ms linear 0ms;
+		transition: all 300ms linear 0ms;
+  	}
+	.main-menu .navigation > li > ul li{
+		font-weight: normal;
+    	padding: 10px 25px;
+	}
+	.main-menu .navigation > li > ul li:hover > a{
+		padding-left: 18px;
+		color: var(--juanit-blackish-color);
+	}
+	.main-menu .navigation > li > ul li:hover > a:before{
+		width: 12px;
+	}
+	.main-menu .navigation > li > ul a:before{
+		position: absolute;
+		content: "";
+		left: 0;
+		right: auto;
+		top: 50%;
+		bottom: auto;
+		-webkit-transform: translateY(-50%);
+		-moz-transform: translateY(-50%);
+		-ms-transform: translateY(-50%);
+		-o-transform: translateY(-50%);
+		transform: translateY(-50%);
+		width: 0;
+		height: 1px;
+		background-color: var(--juanit-blackish-color);
+		-webkit-transition: all 0.3s ease-out 0s;
+		-moz-transition: all 0.3s ease-out 0s;
+		-ms-transition: all 0.3s ease-out 0s;
+		-o-transition: all 0.3s ease-out 0s;
+		transition: all 0.3s ease-out 0s;
+	}
+   .main-menu .navigation > li > ul > li > ul{
+		left: 100%;
+		top: 0;
+		margin-top: -8px;
+   }
+   .main-menu ul > li.dropdown > ul > li.dropdown::after {
+		position: absolute;
+		right: 25px;
+		font-family: "juaninfotechicon";
+		font-size: 16px;
+		content: "\e814";
+		font-weight: 600;
+		margin-left: 8px;
+		top: 5px;
+		color: var(--juanit-blackish-color);
+   }
+	.site-header .site-navigation ul.navigation .righticon{
+		display: none;
+	}
+	.main-menu .navigation > li > ul li.active > a{
+		color: var(--juanit-global-color);
+	}
+	.site-header .juanit-social-links li{
+		float: left;
+	}
+	.site-header .juanit-social-links li:not(:last-child){
+		padding-right: 20px;
+	}
+	.site-header .juanit-social-links li a{
+		color: var(--juanit-white-color);
+	}	
+	.site-header .sticky-header {
+		z-index: 999;
+		opacity: 1;
+		visibility: visible;
+		-ms-animation-name: fadeInDown;
+		-moz-animation-name: fadeInDown;
+		-op-animation-name: fadeInDown;
+		-webkit-animation-name: fadeInDown;
+		animation-name: fadeInDown;
+		-ms-animation-duration: 300ms;
+		-moz-animation-duration: 300ms;
+		-op-animation-duration: 300ms;
+		-webkit-animation-duration: 300ms;
+		animation-duration: 300ms;
+		-ms-animation-timing-function: linear;
+		-moz-animation-timing-function: linear;
+		-op-animation-timing-function: linear;
+		-webkit-animation-timing-function: linear;
+		animation-timing-function: linear;
+		-ms-animation-iteration-count: 1;
+		-moz-animation-iteration-count: 1;
+		-op-animation-iteration-count: 1;
+		-webkit-animation-iteration-count: 1;
+		animation-iteration-count: 1;
+	}
+	@keyframes fadeInDown{
+		0% {
+			opacity: 0;
+			transform: translate3d(0,-100%,0);
+		}
+		
+		100% {
+			opacity: 1;
+			transform: none;
+		}
+	}
+	.sticky-header .site-navigation ul.navigation > li.active > a,
+	.sticky-header .site-navigation ul.navigation > li.active > a:after{
+		color: rgba(255, 255, 255,.8);
+	}
+	.header-style-1{
+		position: relative;
+        margin: 10px 10px 0;
+	}
+	.header-style-1 .juanit-main-header-area>.container-fluid{
+		max-width: none;
+        width: auto;
+        padding: 0 20px 0 0;
+	}
+	.header-style-1 .juanit-sticky-corner {
+        width: 20px;
+        height: 20px;
+    }
+	.header-style-1 .juanit-button-box .juanit-header-button a {
+        display: flex;
+        align-items: center;
+		color: var(--juanit-white-color);
+    }
+	.header-style-1 .juanit-button-box .juanit-header-button a:hover{
+		color: rgba(var(--juanit-white-color-rgb),.8);
+	}
+	.header-style-1 .juanit-button-box .juanit-header-button a:before{
+		display: inline-block;
+        content: "\e85d";
+        width: 50px;
+        height: 50px;
+        font-size: 18px;
+        line-height: 50px;
+        font-weight: 400;
+        font-family: "juaninfotechicon";
+        background-color: var(--juanit-global-color);
+        color: var(--juanit-white-color);
+        border-radius: 50%;
+        text-align: center;
+        margin-right: 10px;
+	}
+	.header-style-1 .juanit-slider-area{
+		max-width: 100%;
+		overflow: hidden;
+		border-radius: 20px;
+	}
+	.juanit-slider-one .juanit-slider-dots-corner{
+		position: absolute;
+        width: 200px;
+        height: 100px;
+        right: 0;
+        bottom: 0;
+        background-color: var(--juanit-white-color);
+        display: block;
+        border-radius: 20px 0 0;
+		z-index: 1;
+	}
+	.header-style-1 .juanit-slider-dots-corner .juanit-top-right-corner {
+        top: -24px;
+        right: 0px;
+        transform: none;
+    }
+	.header-style-1 .juanit-slider-dots-corner .juanit-bottom-left-corner {
+        left: -20px;
+        right: auto;
+        bottom: 4px;
+        transform: none;
+    }
+	.header-style-2 .juanit-contact-info li,
+	.header-style-3 .juanit-contact-info li {
+        display: inline-flex;
+        font-size: 15px;
+    }
+	.header-style-2 .juanit-contact-info li:not(:last-child),
+	.header-style-3 .juanit-contact-info li:not(:last-child){
+		padding: 0 50px 0 0;
+	}
+	.header-style-2 .juanit-header-content,
+	.header-style-2 .juanit-pre-header-wrapper{
+		border-radius: 50px;
+        padding: 0 30px;
+	}
+	.header-style-2 .site-navigation ul.navigation > li > a{
+		height: 85px;
+		line-height: 85px;
+	}
+	.header-style-3 .juanit-pre-header-wrapper{
+		border-bottom: 1px solid rgba(var(--juanit-blackish-color-rgb),.2);
+	}
+	.header-style-3 .juanit-pre-header-wrapper .juanit-pre-header-right{
+		padding-left: 35px;
+        border-left: 1px solid rgba(var(--juanit-blackish-color-rgb), .2);
+	}
+	.header-style-3 .site-navigation ul.navigation > li > a{
+		height: 85px;
+		line-height: 85px;
+	}
+	.header-style-3 .site-navigation{
+		margin: 0 0 0 15%;
+	}
+	.header-style-4 .juanit-pre-header-wrapper{
+		width: calc(100% - 100px);
+        margin: 0 auto;
+        border-radius: 0 0 20px 20px;
+	}
+	.header-style-4 .juanit-pre-header-wrapper .container-fluid{
+		padding: 0 20px;
+		width: auto;
+		max-width: none;
+	}
+	.header-style-4 .juanit-social-links li:not(:last-child){
+		padding-right: 15px;
+	}
+	.header-style-4 .juanit-main-header-area .container-fluid{
+		max-width: none;
+        width: auto;
+        padding: 0 50px;
+	}
+	.header-style-4 .juanit-menuarea{
+		margin: 0 0 0 3%;
+	}
+	.header-style-4 .site-navigation ul.navigation > li > a{
+		height: 90px;
+		line-height: 90px;
+	}
+	.header-style-5 .juanit-main-header-area .container-fluid{
+		max-width: none;
+        width: auto;
+        padding: 0 30px;
+	}
+	.header-style-5 .juanit-header-content-wrapper{
+		position: relative;
+        padding-right: 30px;
+        background-color: var(--juanit-white-color);
+        border-radius: 0 0 20px 0;
+	}
+	.header-style-5 .juanit-header-content-wrapper:before,
+	.header-style-5 .juanit-header-content-wrapper:after,
+	.header-style-5 .juanit-button-box-second::before,
+	.header-style-5 .juanit-button-box-second:after{
+		content: "";
+        position: absolute;
+        background-color: transparent;
+        height: 40px;
+        width: 20px;
+        box-shadow: 0 -20px 0 0 var(--juanit-white-color);
+	}
+	.header-style-5 .juanit-header-content-wrapper:before{
+		bottom: -40px;
+        right: calc(98% - 1px);
+        border-top-left-radius: 20px;
+	}
+	.header-style-5 .juanit-header-content-wrapper:after{
+		top: 0;
+        left: 100%;
+        border-top-left-radius: 20px;
+	}
+	.header-style-5 .juanit-menuarea{
+		margin: 0 0 0 70px;
+	}
+	.header-style-5 .site-navigation ul.navigation > li > a{
+		height: 80px;
+		line-height: 80px;
+	}
+	.header-style-5 .juanit-button-box-second{
+		position: relative;
+        padding: 10px 50px 15px 20px;
+        background-color: var(--juanit-white-color);
+        border-radius: 0 0 0 20px;
+        height: 80px;
+	}
+	.header-style-5 .juanit-button-box-second:before{
+		top: 0;
+        right: 100%;
+        border-top-right-radius: 20px;
+	}
+	.header-style-5 .juanit-button-box-second:after{
+		bottom: -40px;
+        left: calc(92% - 1px);
+        border-top-right-radius: 20px;
+	}
+	.header-style-5 .juanit-slider-area{
+		margin: 10px 30px 0;
+        max-width: 100%;
+        overflow: hidden;
+        border-radius: 20px;
+	}
+	.header-style-6 .juanit-main-header-area .container-fluid{
+		max-width: none;
+        width: auto;
+        padding: 0 40px;
+	}
+	.header-style-6 .juanit-logo{
+		margin-right: 15%;
+        order: 1;
+	}
+	.header-style-6 .juanit-menuarea{
+		order: 0;
+	}
+	.header-style-6 .juanit-right-box{
+		order: 2;
+	}
+	.header-style-7 .juanit-main-header-area .container-fluid{
+		max-width: none;
+		width: auto;
+		padding: 0 25px;
+	}
+	.header-style-7 .site-navigation {
+		margin: 0 0 0 50px;
+		flex: 1;
+	}
+	.header-style-7 .juanit-header-button{
+		font-size: 18px;
+        line-height: 24px;
+	}
+	.header-style-7 .juanit-header-button a,
+	.header-style-8 .juanit-header-button a{
+		display: flex;
+		align-items: center;
+	}
+	.header-style-8 .juanit-header-button a{
+		color: var(--juanit-white-color);
+	}
+	.header-style-7 .juanit-header-button a::before,
+	.header-style-8 .juanit-header-button a::before {
+        display: inline-block;
+        content: "\e85d";
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        line-height: 50px;
+        font-weight: 400;
+        font-family: "juaninfotechicon";
+        background-color: var(--juanit-light-color-3);
+        color: var(--juanit-global-color);
+        border-radius: 50%;
+        text-align: center;
+        margin-right: 10px;
+    }
+	.header-style-8 .juanit-header-button a::before{
+		font-size: 18px;
+		background-color: var(--juanit-light-color);
+	}
+	.header-style-8{
+		margin: 30px 30px 0;
+	}
+	.header-style-8 .juanit-main-header-area .container-fluid{
+		max-width: none;
+        width: auto;
+        padding: 0 25px;
+	}
+	.header-style-8 .juanit-menuarea{
+		position: relative;
+        padding: 0 25px;
+        background-color: var(--juanit-white-color);
+        border-radius: 0 0 20px 20px;
+        margin-left: 10%;
+	}
+	.header-style-8 .juanit-menuarea:before,
+	.header-style-8 .juanit-menuarea:after{
+		content: "";
+        position: absolute;
+        background-color: transparent;
+        height: 40px;
+        width: 20px;
+        top: 0;
+        box-shadow: 0 -20px 0 0 var(--juanit-white-color);
+	}
+	.header-style-8 .juanit-menuarea:before{
+		right: 100%;
+        border-top-right-radius: 20px;
+	}
+	.header-style-8 .juanit-menuarea:after{
+		left: 100%;
+        border-top-left-radius: 20px;
+	}
+	.header-style-8 .site-navigation ul.navigation > li > a{
+		height: 75px;
+		line-height: 75px;
+	}
+	.header-style-9{
+		position: relative;
+		margin: 0 15px;
+	}
+	.header-style-9 .juanit-pre-header-wrapper .container-fluid{
+		padding: 0 20px;
+		max-width: none;
+		width: auto;
+	}
+	.site-header.header-style-9 .juanit-social-links li:not(:last-child){
+		padding-right: 15px;
+	}
+	.header-style-9 .juanit-main-header-area .container-fluid{
+		max-width: none;
+		width: auto;
+		padding: 0 0 0 25px;
+	}
+	.header-style-9 .juanit-menuarea{
+		flex: 1;
+		margin-left: 40px;
+	}
+	.header-style-9 .site-navigation ul.navigation > li > a{
+		height: 85px;
+		line-height: 85px;
+		color: var(--juanit-white-color);
+	}
+	.header-style-9 .juanit-right-box{
+		position: relative;
+        padding: 10px 0 15px 20px;
+        background-color: var(--juanit-white-color);
+        border-radius: 0 0 0 20px;
+        height: 85px;
+        margin-left: 20px;
+        z-index: 1;
+	}
+	.header-style-9 .juanit-right-box:before,
+	.header-style-9 .juanit-right-box:after{
+		content: "";
+        position: absolute;
+        background-color: transparent;
+        height: 40px;
+        width: 20px;
+        box-shadow: 0 -20px 0 0 var(--juanit-white-color);
+        z-index: 0;
+	}
+	.header-style-9 .juanit-right-box:before{
+		top: 0;
+        right: 100%;
+        border-top-right-radius: 20px;
+	}
+	.header-style-9 .juanit-right-box:after{
+		bottom: -40px;
+        left: calc(100% - 20px);
+        border-top-right-radius: 20px;
+	}
+	/*=== Title Bar ===*/
+	.juanit-title-bar-wrapper{
+		margin: 10px 10px 0;
+        max-width: 100%;
+        overflow: hidden;
+        border-radius: 20px;
+	}
+	/*=== Banner Slider ===*/
+	.juanit-slider-two{
+		position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+	}
+	.header-style-3 .juanit-slider-three,
+	.juanit-slider-six{
+		margin: 0 15px;
+        max-width: 100%;
+        overflow: hidden;
+        border-radius: 20px;
+	}
+	.juanit-slider-four{
+		margin: 0 50px;
+		max-width: 100%;
+		overflow: hidden;
+		border-radius: 20px;
+	}
+	.juanit-slider-six{
+		margin: 0 40px;
+	}
+	.juanit-slider-seven{
+		margin: 0 20px;
+		max-width: 100%;
+		overflow: hidden;
+		border-radius: 20px;
+	}
+	.juanit-slider-eight{
+		max-width: 100%;
+        overflow: hidden;
+        border-radius: 20px;
+	}
+	.juanit-slider-nine{
+		max-width: 100%;
+        overflow: hidden;
+        border-radius: 20px;
+	}
+	/*=== Blog Classic ===*/
+	.blog-right-col{
+		flex: 0 0 72%;
+		max-width: 72%;
+		padding-right: 46px;
+	}
+	.blog-left-col,
+	.service-left-col{
+		flex: 0 0 28%;
+    	max-width: 28%;
+	}
+	/*=== Service Detail ===*/
+	.service-right-col{
+		flex: 0 0 72%;
+		max-width: 72%;
+		padding-left: 42px;
+	}
+}
+
+@media (min-width: 1025px){
+	/*=== Img Animation ===*/
+	.juanit-animation-style1{
+		clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+	}
+	.juanit-animation-style1.active,
+	.juanit-animation-style2.active,
+	.juanit-animation-style3.active,
+	.juanit-animation-style4.active{
+		clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+	}
+	.juanit-animation-style1 img{
+		transform: scale(1.5) translate(-100px, 0);
+	}
+	.juanit-animation-style1.active img,
+	.juanit-animation-style2.active img,
+	.juanit-animation-style3.active img,
+	.juanit-animation-style4.active img{
+		transform: scale(1) translate(0, 0);
+	}
+	.juanit-animation-style2{
+		clip-path: polygon(100% 0%,100% 0%,100% 100%,100% 100%);
+	}
+	.juanit-animation-style2 img{
+		transform: scale(1.5) translate(100px,0px);
+	}
+	.juanit-animation-style3 {
+		clip-path: polygon(0% 100%, 100% 100%, 100% 100%, 0 100%);
+	}
+	.juanit-animation-style3 img {
+		transform: scale(1.5) translate(0, 100px);
+	} 
+	.juanit-animation-style4 {
+		clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+	}
+	.juanit-animation-style4  img {
+		transform: scale(1.5) translate(0, -100px);
+	}
+	.juanit-animation-style7 img {
+		transform:  scale(0.5);
+		transition: 0.9s;
+	}
+	.juanit-animation-style7.active img {
+		transform:  scale(1);
+	}
+	/*=== Homepage 02 ===*/
+	.testimonial-two{
+		border-radius: 30px;
+	}
+	/*=== Homepage 05 ===*/
+	.juanit-static-box-style-1{
+		padding: 0!important
+	}
+	.juanit-static-box-style-1:not(.juanit-active) .juanit-bg-imgbox{
+		background-color: var(--juanit-light-color);
+		background-image: none !important;
+	}
+	.juanit-elementor-bg-color-light .juanit-static-box-style-1:not(.juanit-active) .juanit-bg-imgbox{
+		background-color: var(--juanit-white-color);
+	}
+	.juanit-static-box-style-1:not(.juanit-active) .juanit-bg-imgbox::after{
+		background: transparent;
+	}
+	/*=== Portfolio Detail ===*/
+	.portfolio-single .ihbox-style-area .col-xl-3:not(:last-child) .juanit-ihbox-style-14{
+		border-right: 1px solid #DDDDDD;
+	}
+}
+
+@media screen and (min-width: 992px){
+	.site-footer .juanit-footer-widget-col-1{
+		flex: 0 0 34%;
+        max-width: 34%;
+	}
+	.site-footer .juanit-footer-widget-col-2,
+	.site-footer .juanit-footer-widget-col-3,
+	.site-footer .juanit-footer-widget-col-4{
+		flex: 0 0 22%;
+        max-width: 22%;
+	}
+}
+
+@media (min-width: 768px){
+	.juanit-col-20{
+		width: 20%;
+	}
+	.juanit-column-three .juanit-portfolio-style-5:nth-child(-n+9){
+		width: 29%;
+	}	.juanit-column-three .juanit-portfolio-style-5:nth-child(1),
+	.juanit-column-three .juanit-portfolio-style-5:nth-child(5){
+		width: 42%;
+	} 
+	.juanit-column-three .juanit-portfolio-style-5 .juanit-featured-wrapper img{
+		height: 415px;
+		object-fit: cover;
+	}
+	.about-section-nine .juanit-col1,
+	.about-section-nine .juanit-col3{
+		width: 30%;
+	}
+	.about-section-nine .juanit-col2{
+		width: 40%;
+	}
+	/*=== Homepage 08 ===*/
+	.testimonial-eight-col-1{
+		width: 40%;
+	}
+	.testimonial-eight-col-2{
+		width: 30%;
+	}
+	.testimonial-eight-col-3{
+		width: 30%;
+	}
+	.before-after-eight-left-top .juanit-col1{
+		width: 62%;
+	}
+	.before-after-eight-left-top .juanit-col2{
+		width: 19%;
+	}
+	.before-after-eight-left-top .juanit-col3{
+		width: 19%;
+	}
+	.before-after-eight-left-bottom .juanit-col1{
+		width: 16%;
+	}
+	.before-after-eight-left-bottom .juanit-col2{
+		width: 16%;
+	}
+	.before-after-eight-left-bottom .juanit-col3{
+		width: 68%;
+	}
+}
+
+@media (min-width: 575px){
+	.juanit-testimonial-style-2 .juanit-featured-wrapper img{
+		display: none;
+	}
+	.juanit-testimonial-style-2 .juaniinfotech-box-img{
+		border-radius: 30px;
+		background-position: center center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+}
+
+@media(max-width: 1700px) and (min-width: 1367px){
+	.before-after-left-area{
+		padding: 90px 60px 0px 60px;
+	}
+}
+
+@media (min-width: 1367px) and (max-width: 1780px){
+	.testimonial-four-spacing{
+		padding-left: 170px;
+	}
+}
+
+@media (min-width: 1367px) and (max-width: 1600px){
+	.testimonial-four-spacing{
+		padding-left: 120px;
+	}
+	.before-after-eight-left-box, 
+	.before-after-eight-left-top,
+	.before-after-eight-right-box{
+		padding-left: 80px;
+	}
+}
+
+@media (min-width: 1367px) and (max-width: 1400px){
+	.testimonial-four-spacing{
+		padding-left: 65px;
+	}
+}
+
+@media(min-width: 1199px) and (max-width: 1680px){
+	.portfolio-section-seven .juanit-portfolio-heading-wrapper .juanit-heading-subheading .juanit-title{
+		display: -webkit-box;
+        -webkit-box-orient: vertical;
+        position: relative;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+	}
+}
+
+@media(min-width: 1025px) and (max-width: 1366px){
+	.juanit-ihbox-style-22 .juanit-heading-desc,
+	.juanit-ihbox-style-22 .juanit-element-title{
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 1;
+		line-clamp: 1;
+		overflow: hidden;
+	}
+	.juanit-ihbox-style-22 .juanit-heading-desc{
+		line-clamp: 2;
+		-webkit-line-clamp: 2;
+	}
+}
+
+@media(min-width: 1025px) and (max-width: 1200px){
+	.juanit-ihbox-style-8 .juanit-ihbox-box {
+		display: block !important;
+	}
+	.juanit-ihbox-style-8 .juanit-ihbox-icon, 
+	.juanit-ihbox-style-8 .juanit-ihbox-svg {
+		margin: 0 0 20px !important;
+	}
+	.juanit-ihbox-style-7 .juanit-icon-wrapper{
+		display: block !important;
+	}
+	.juanit-ihbox-style-7 .juanit-ihbox-icon,
+	.juanit-ihbox-style-7 .juanit-ihbox-svg {
+		margin: 0 0 20px !important;
+	}
+	.juanit-ihbox-style-15 .juanit-ihbox-box{
+		display: block !important;
+	}
+	.juanit-static-box-style-1 .juanit-content-box{
+		padding:50px
+	}
+	.juanit-static-box-style-1 .juanit-bg-imgbox .juanit-static-box-title,
+	.juanit-static-box-style-1 .juanit-content-box .juanit-static-box-title{
+		font-size: 20px;
+		line-height: 26px
+	}
+	.juanit-ihbox-style-19 .juanit-ihbox-box{
+		padding: 50px 25px 25px;
+	}
+	.about-six-col-1,
+	.about-six-col-3{
+		width: 30%;
+	}
+	.about-six-col-2{
+		width: 40%;
+	}
+	.about-us-nine-bg .juanit-col1{
+		width: 40%;
+	}
+	.about-us-nine-bg .juanit-col2{
+		width: 60%;
+	}
+}
+
+@media (min-width: 1201px) and (max-width: 1700px){
+	.service-section-nine{
+		padding-bottom: 80px;
+	}
+}
+
+@media (min-width: 1201px) and (max-width: 1480px){
+	.header-style-5 .juanit-menuarea{
+		margin: 0 0 0 30px;
+	}
+	.header-style-5 .site-navigation ul.navigation > li > a{
+		margin: 0 15px;
+	}
+	.header-style-8{
+		margin: 25px 25px 0;
+	}
+	.header-style-8 .juanit-menuarea{
+		margin-left: 5%;
+		padding: 0 10px;
+	}
+}
+
+@media (min-width: 1201px) and (max-width: 1450px){
+	.header-style-6 .site-navigation ul.navigation > li > a{
+		margin: 0 15px;
+	}
+	.header-style-6 .juanit-logo{
+		margin-right: 12%;
+	}
+	.header-style-7 .site-navigation{
+		margin: 0 0 0 30px;
+	}
+	.header-style-7 .site-navigation ul.navigation > li > a{
+		margin: 0 18px;
+	}
+}
+
+@media (min-width:1201px) and (max-width:1400px){
+	.juanit-static-box-style-1 .juanit-bg-imgbox .juanit-static-box-title,
+	.juanit-static-box-style-1 .juanit-content-box .juanit-static-box-title{
+		font-size:22px;
+		line-height: 28px
+	}
+}
+
+@media (min-width:1201px) and (max-width:1366px){
+	.juanit-ihbox-style-13 .juanit-element-heading,
+	.juanit-ihbox-style-13 .juanit-element-title{
+		font-size: 16px;
+		line-height: 22px;
+	}
+	.header-style-4 .juanit-pre-header-wrapper{
+		width: calc(100% - 60px);
+	}
+	.header-style-4 .juanit-main-header-area .container-fluid,
+	.header-style-6 .juanit-main-header-area .container-fluid{
+		padding: 0 30px;
+	}
+	.juanit-slider-four,
+	.juanit-slider-six{
+		margin: 0 30px;
+	}
+	.header-style-5 .juanit-menuarea{
+		margin: 0 0 0 10px;
+	}
+	.header-style-6 .site-navigation ul.navigation > li > a{
+		margin: 0 10px;
+	}
+	.juanit-blog-style-5 .juanit-post-title{
+		margin-bottom: 132px;
+	}
+	.juanit-blog-style-5 .juaniinfotech-box-content{
+		padding: 30px 30px 20px;
+	}
+}
+
+@media (min-width:1201px) and (max-width:1370px){
+	.juanit-blog-style-3 .juanit-meta-line,
+	.juanit-blog-style-3 .juanit-meta-line a{
+		font-size: 12px;
+		line-height: 20px;
+	}
+	.juanit-blog-style-3 .juaniinfotech-box-content {
+		padding: 80px 30px;
+	}
+}
+
+@media(min-width: 1201px) and (max-width: 1340px){
+	.juanit-blog-style-5 .juanit-post-title{
+		margin-bottom: 120px;
+	}
+}
+
+@media(min-width: 1200px) and (max-width: 1300px){
+	.footer-style-3 .juanit-newsletter h3{
+		font-size: 35px;
+	}
+	.footer-style-3 .juanit-newsletter button{
+		width: 37%;
+	}
+}
+
+@media(min-width: 1201px) and (max-width: 1300px){
+	.juanit-blog-style-5 .juanit-post-title{
+		margin-bottom: 110px;
+	}
+}
+
+@media(min-width: 1201px) and (max-width: 1260px){
+	.juanit-blog-style-5 .juanit-post-title{
+		margin-bottom: 100px;
+	}
+}
+
+@media (min-width:1025px) and (max-width:1600px){
+	.testimonial-section-nine .juanit-inner{
+		padding: 0 80px;
+	}
+	.testimonial-nine-arrow .swiper-button-prev{
+		left: 10px;
+	}
+	.testimonial-nine-arrow .swiper-button-next{
+		right: 10px;
+	}
+}
+
+@media (min-width:992px) and (max-width:1200px){
+	.juaniinfotech-ele-ptable-style-1 .juanit-pricing-table-box{
+		padding: 40px 30px;
+	}
+	.juaniinfotech-ele-ptable-style-2 .juanit-pricing-table-box{
+		padding: 40px 30px 70px;
+	}
+}
+
+@media (min-width:768px) and (max-width:1200px){
+	.about-two-content .juanit-fid-style-one .juaniinfotech-ele-fid-style-1:last-child{
+		display: none;
+	}
+}
+
+@media(min-width: 575px) and (max-width: 767px){
+	.juanit-testimonial-style-7 .juanit-featured-wrapper img{
+		width: 50px;
+		height: 50px;
+	}
+}
+
+@media(min-width: 500px) and (max-width: 767px){
+	.juanit-ihbox-style-18 .juanit-ihbox-headingicon{
+		padding: 20px;
+	}
+	.juanit-ihbox-style-18 .juanit-ihbox-svg-wrapper,
+	.juanit-ihbox-style-18 .juanit-ihbox-icon-wrapper{
+		font-size: 17px;
+		line-height: 17px;
+	}
+	.juanit-ihbox-style-18 .juanit-element-title{
+		font-size: 16px;
+		line-height: 26px;
+	}
+}
+
+

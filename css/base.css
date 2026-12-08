@@ -1,0 +1,1003 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet');
+:root {
+    --juanit-global-color: #ee722b;
+    --juanit-secondary-color: #403226;
+    --juanit-light-color: #f6f6f6;
+    --juanit-light-color-2: #f8f8f8;
+    --juanit-light-color-3: #f3f7fa;
+    --juanit-light-color-rgb: 246,246,246;
+    --juanit-white-color: #ffffff;
+    --juanit-white-color-rgb: 255,255,255;
+    --juanit-blackish-color: #403226;
+    --juanit-blackish-color-rgb: 64, 50, 38;
+    --juanit-link-color-normal: #403226;
+    --juanit-link-color-hover: #ee722b;
+    --juanit-global-color-rgb: 187, 154, 101;
+    --juanit-secondary-color-rgb: 64, 50, 38;
+    --juanit-responsive-breakpoint: 1200px;
+    --juanit-body-typography-font-family: 'Roboto', sans-serif;
+    --juanit-body-typography-variant: 300;
+    --juanit-body-typography-font-size: 16px;
+    --juanit-body-typography-line-height: 1.6;
+    --juanit-body-typography-color: #666666;
+    --juanit-heading-typography-font-family: "Space Grotesk", sans-serif;
+    --juanit-heading-color: #403226;
+    --juanit-heading-font-variant: 700;
+    --juanit-btn-typography-font-family: "Space Grotesk", sans-serif;
+    --juanit-btn-typography-variant: 600;
+    --juanit-btn-typography-font-size: 16px;
+    --juanit-btn-typography-line-height: 24px;
+}
+
+/* Critical map loading state: keep embeds hidden until Google Maps is ready. */
+.omr-map-shell {
+    width: 100%;
+    min-height: 250px;
+    overflow: hidden;
+    background: #eef2f5;
+}
+
+.omr-map-shell-footer {
+    width: min(300px, 100%);
+}
+
+.omr-map-embed {
+    display: block;
+    max-width: 100%;
+    opacity: 1;
+    transition: opacity 220ms ease-in;
+}
+
+.omr-map-embed.is-loading {
+    opacity: 0;
+}
+
+/*----------------------------------------*/
+/* 00 - General 
+/*----------------------------------------*/
+ html {
+     font-family: sans-serif;
+     -webkit-text-size-adjust: 100%;
+     -ms-text-size-adjust: 100%;
+}
+ *{
+     -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+     box-sizing: border-box;
+}
+ body {
+     margin: 0;
+     overflow-x: hidden;
+}
+ p {
+     margin: 0 0 25px;
+}
+ article, aside, details, figcaption, figure, footer, header, main, menu, nav, section, summary {
+     display: block;
+}
+ audio, canvas, progress, video {
+     display: inline-block;
+     vertical-align: baseline;
+}
+ audio:not([controls]) {
+     display: none;
+     height: 0;
+}
+ [hidden], template {
+     display: none;
+}
+ a {
+     background-color: transparent;
+}
+ abbr[title] {
+     border-bottom: 1px dotted;
+}
+ small {
+     font-size: 80%;
+}
+ sub, sup {
+     font-size: 75%;
+     line-height: 0;
+     position: relative;
+     vertical-align: baseline;
+}
+ sup {
+     top: -0.5em;
+}
+ sub {
+     bottom: -0.25em;
+}
+ img {
+     border: 0;
+}
+ svg:not(:root) {
+     overflow: hidden;
+}
+ figure {
+     margin: 0;
+}
+ hr {
+     -webkit-box-sizing: content-box;
+     -moz-box-sizing: content-box;
+     box-sizing: content-box;
+}
+ code, kbd, pre, samp {
+     font-size: 1em;
+}
+ button, input, optgroup, select, textarea {
+     color: inherit;
+     font: inherit;
+     margin: 0;
+}
+ select {
+     text-transform: none;
+}
+ button {
+     overflow: visible;
+}
+ button, input, select, textarea {
+     max-width: 100%;
+}
+ button, html input[type="button"], input[type="reset"], input[type="submit"] {
+     -webkit-appearance: button;
+     cursor: pointer;
+}
+ button[disabled], html input[disabled] {
+     cursor: default;
+     opacity: .5;
+}
+ button::-moz-focus-inner, input::-moz-focus-inner {
+     border: 0;
+     padding: 0;
+}
+ input[type="checkbox"], input[type="radio"] {
+     -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+     box-sizing: border-box;
+     margin-right: 0.4375em;
+     padding: 0;
+}
+ input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button {
+     height: auto;
+}
+ input[type="search"] {
+     -webkit-appearance: textfield;
+}
+ input[type="search"]::-webkit-search-cancel-button, input[type="search"]::-webkit-search-decoration {
+     -webkit-appearance: none;
+}
+ fieldset {
+     border: 1px solid #d1d1d1;
+     margin: 0 0 1.75em;
+     padding: 0.875em;
+}
+ fieldset > :last-child {
+     margin-bottom: 0;
+}
+ legend {
+     border: 0;
+     padding: 0;
+}
+ textarea {
+     overflow: auto;
+     vertical-align: top;
+}
+ optgroup {
+     font-weight: bold;
+}
+ textarea:hover, input:hover, textarea:active, input:active, textarea:focus, input:focus, .form-control:focus {
+     outline:0px !important;
+     -webkit-appearance:none;
+     box-shadow: none !important;
+}
+ .form-select{
+	font-size: 14px;
+	font-weight: 500;
+     padding: 0 100px 0 30px;
+	 height: 50px;
+	 border: none;
+	 border-radius: 50px;
+	 cursor: pointer;
+	 color: #666;
+	 background-color: var(--juanit-light-color);
+}
+ .form-select:focus {
+     border-color: #1bbde4;
+     outline: 0;
+     box-shadow: none;
+}
+/*----------------------------------------*/
+/* 01 - Typography 
+/*----------------------------------------*/
+ body {
+     font-family:var(--juanit-body-typography-font-family);
+     font-weight: var(--juanit-body-typography-variant);
+     color: var(--juanit-body-typography-color);
+     font-size: var(--juanit-body-typography-font-size);
+     line-height: var(--juanit-body-typography-line-height);
+     color: var(--juanit-body-typography-color);
+     text-transform: none;
+     font-style: normal;
+}
+ h1, h2, h3, h4, h5, h6 {
+     font-family:var(--juanit-heading-typography-font-family);
+     font-weight: var(--juanit-heading-font-variant);
+     color: var(--juanit-heading-color);
+	 margin-bottom: 20px;
+}
+ h1 {
+     font-size: 46px;
+     line-height: 56px;
+     letter-spacing: -0.25px;
+}
+ h2 {
+     font-size: 40px;
+     line-height: 50px;
+     letter-spacing: -0.25px;
+}
+ h3 {
+     font-size: 36px;
+     line-height: 46px;
+     letter-spacing: -0.25px;
+}
+ h4 {
+     font-size: 30px;
+     line-height: 40px;
+     letter-spacing: -0.25px;
+}
+ h5 {
+     font-size: 24px;
+     line-height: 34px;
+     letter-spacing: -0.25px;
+}
+ h6 {
+     font-size: 20px;
+     line-height: 30px;
+     letter-spacing: -0.25px;
+}
+ ul {
+     margin: 0;
+     padding: 0;
+     list-style: none;
+}
+ a {
+     transition: all .25s ease-in-out;
+     color: var(--juanit-link-color-normal);
+     text-decoration: none;
+}
+ a:focus {
+     text-decoration: none !important;
+}
+ a:focus, a:hover {
+     color: var(--juanit-link-color-hover) !important;
+     text-decoration: none !important;
+}
+ a.link-btn, .link-btn a{
+     font-family: "Montserrat", Arial, Helvetica, sans-serif;
+     font-weight: 700;
+     text-transform: uppercase;
+     font-size: 14px;
+     letter-spacing: 1px;
+}
+ a.link-btn i, .link-btn a i{
+     padding-left: 10px;
+}
+ .juanit-btn {
+	 position: relative;
+     display: inline-block;
+     text-decoration: none;
+	 box-shadow: none;
+     font-family: var(--juanit-btn-typography-font-family);
+     font-size: var(--juanit-btn-typography-font-size);
+     font-weight: var(--juanit-btn-typography-variant);
+     line-height: var(--juanit-btn-typography-line-height);
+     letter-spacing: -.25px;
+	 text-transform: capitalize;
+	 font-style: normal;
+     padding: 13px 30px;
+     border: none;
+	 border-radius: 30px;
+	 transition: all .3s;
+	 z-index: 1;
+	 color: var(--juanit-blackish-color);
+	 background-color: var(--juanit-white-color);
+}
+.juanit-btn:after{
+	content: '\e8eb';
+    font-family: "juaninfotechicon";
+	position: absolute;
+    right: -35px;
+    left: auto;
+    width: 50px;
+    height: 50px;
+    background-color: var(--juanit-global-color);
+    color: var(--juanit-white-color);
+    top: 0;
+    border-radius: 50%;
+    line-height: 50px;
+    font-size: 12px;
+    text-align: center;
+    transform: translate3d(0, 0, 0) rotateZ(0);
+    transform-style: preserve-3d;
+    transition: all .5s ease-in-out;
+}
+.juanit-btn .juanit-button-content-wrapper,
+.juanit-button .juanit-button-wrapper,
+.juanit-static-btn .juanit-button-inner .juanit-button-wrapper{
+	display: flex;
+	justify-content: center;
+	overflow: hidden;
+}
+.juanit-btn .juanit-button-text,
+.juanit-static-btn .juanit-button-inner .juanit-button-wrapper span{
+	position: relative;
+    overflow: hidden;
+	text-decoration: inherit;
+}
+.juanit-btn:hover .juanit-button-text,
+.juanit-button:hover .juanit-button-text,
+.juanit-static-btn .juanit-button-inner:hover .juanit-button-wrapper span{
+	animation: MoveUpInitial .2s forwards,MoveUpEnd .2s forwards .2s;
+}
+@keyframes MoveUpInitial{
+	0% {
+		transform: translate3d(0, 0, 0);
+	}
+	
+	50% {
+		transform: translate3d(0, -30%, 0);
+	}
+	100% {
+		transform: translate3d(0, -105%, 0);
+	}
+}
+@keyframes MoveUpEnd {
+	0% {
+		transform: translate3d(0, 100%, 0);
+	}
+	
+	100% {
+		transform: translate3d(0, 0, 0);
+	}
+}
+.juanit-btn:hover:after,
+.juanit-static-btn .juanit-button-inner:hover .juanit-button-wrapper::after{
+	transform: translate3d(10px, 0, 0) rotateZ(45deg);
+}
+.juanit-btn-outline{
+	color: var(--juanit-global-color);
+	background-color: transparent;
+	border: 1px solid rgba(var(--juanit-blackish-color-rgb),.2);
+}
+.juanit-btn-outline:hover{
+	color: var(--juanit-blackish-color);
+}
+.juanit-btn-color-blackish .juanit-btn{
+	color: var(--juanit-blackish-color);
+}
+.juanit-btn-color-blackish .juanit-btn:hover{
+	color: var(--juanit-global-color);
+}
+.juanit-btn-global{
+	color: var(--juanit-white-color);
+	background-color: var(--juanit-global-color);
+}
+.juanit-btn-global:after{
+	color: var(--juanit-global-color);
+	background-color: var(--juanit-white-color);
+}
+.juanit-btn-global:hover{
+	color: var(--juanit-white-color);
+}
+.juanit-btn-hover-white{
+	color: var(--juanit-white-color);
+	background-color: var(--juanit-global-color);
+}
+.juanit-btn-hover-white:hover{
+	color: var(--juanit-blackish-color);
+	background-color: var(--juanit-white-color);
+}
+.juanit-btn-blackish{
+	color: var(--juanit-white-color);
+	background-color: var(--juanit-blackish-color);
+}
+.juanit-btn-blackish:hover{
+	color: var(--juanit-white-color);
+}
+.juanit-btn:focus{
+	color: var(--juanit-white-color);
+}
+/** Divider **/
+ .sep-line{
+     height: 1px;
+     border-top: 1px solid #ebebeb;
+     display: block;
+     position: relative;
+     top: 1px;
+     width: 100%;
+}
+
+/*----------------------------------------*/
+/* 02 - Background Color 
+/*----------------------------------------*/
+
+.juanit-globalcolor{
+	color: var(--juanit-global-color);
+}
+ body .juanit-bg-color-global{
+     background-color: var(--juanit-global-color);
+}
+ body .juanit-bg-color-secondary{
+     background-color: var(--juanit-secondary-color);
+}
+ body .juanit-bg-color-light{
+     background-color: var(--juanit-light-color);
+}
+ body .juanit-bg-color-light-2{
+	background-color: var(--juanit-light-color-2);
+}
+ body .juanit-bg-color-light-3{
+	background-color: var(--juanit-light-color-3);
+}
+ body .juanit-bg-color-blackish{
+     background-color: var(--juanit-blackish-color);
+}
+ body .juanit-color-global{
+     color: var(--juanit-global-color);
+}
+body .juanit-color-blackish{
+	color: var(--juanit-blackish-color);
+}
+ body .juanit-bg-color-white{
+	 background-color: var(--juanit-white-color);
+ }
+
+/*----------------------------------------*/
+/* 03 - Background Position & Size 
+/*----------------------------------------*/
+ .bg-cover{
+    background-size: cover;
+}
+ .bg-contain{
+    background-size: contain;
+}
+ .bg-pos-l{
+    background-position: left;
+}
+ .bg-pos-r{
+    background-position: right;
+}
+ .bg-pos-rt{
+    background-position: right top;
+}
+ .bg-pos-lt{
+    background-position: left top;
+}
+ .bg-pos-rb{
+    background-position: right bottom;
+}
+ .bg-pos-lb{
+    background-position: left bottom;
+}
+
+/*----------------------------------------*/
+/* 04 - Helper Class 
+/*----------------------------------------*/
+.section-xl{
+	padding-top: 100px;
+	padding-bottom: 100px;
+}
+.section-lgt{
+	padding-top: 100px;
+}
+.section-md{
+	padding-top: 100px;
+	padding-bottom: 70px;
+}
+.section-lgb{
+    padding-bottom:70px;
+} 
+.section-lgx{
+	padding-top: 70px;
+	padding-bottom: 90px;
+}
+.section-lg{
+	padding-top: 90px;
+	padding-bottom: 80px;
+}
+/*----------------------------------------*/
+/* 05 - Social icons 
+/*----------------------------------------*/
+ .social-icons {
+     list-style: none;
+     margin: 0px;
+     padding: 0px;
+     font-size: 15px;
+     padding-top: 2px;
+     padding-bottom: 3px;
+}
+ .juanit-social-li {
+     display: inline-block;
+	 vertical-align: top;
+}
+.juanit-social-li:not(:last-child){
+	padding: 0 11px 0 0;
+}
+
+/*----------------------------------------*/
+/* 06 - Header 
+/*----------------------------------------*/
+ .navbar-brand .navbar-brand-item {
+     height: 60px;
+     display: block;
+     width: auto;
+}
+ .site-header{
+     position: relative;
+}
+ .site-header .site-branding img {
+     max-width: 100%;
+     height: auto;
+     max-height: 100px;
+	 display: inline-block;
+     -webkit-transition: all 300ms ease;
+     transition: all 300ms ease;
+}
+ .site-navigation ul.navigation > li > a {
+	 font-size: 20px;
+	 font-weight: 600;
+     position: relative;
+     z-index: 1;
+	 display: flex;
+	 align-items: center;
+	 text-transform: none;
+     letter-spacing: 0px;
+     color: var(--juanit-blackish-color);
+}
+.site-navigation ul.navigation > li > a:hover:after{
+    color: rgba(255, 255, 255,.8);
+}
+.main-menu .navigation > li > ul a{
+	position: relative;
+    display: table-cell;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0px;
+	text-transform: none;
+    font-style: normal;
+    color: var(--juanit-blackish-color);
+    font-family: var(--juanit-heading-typography-font-family);
+}
+.main-menu .navigation > li > ul a:after{
+	display: none;
+}
+ .site-navigation ul.navigation a{
+     font-family: var(--juanit-heading-typography-font-family);
+     font-weight: normal;
+     font-size: 16px;
+     font-style: normal;
+}
+ .main-menu .navigation > li {
+     position: relative;
+     float: left;
+     -webkit-transition: all 300ms ease;
+     -moz-transition: all 300ms ease;
+     -ms-transition: all 300ms ease;
+     -o-transition: all 300ms ease;
+     transition: all 300ms ease;
+}
+ .main-menu .navigation > li > ul > li > ul {
+     left: 100%;
+     top: 0;
+}
+ .main-menu .navigation > li.dropdown:hover > ul , .main-menu .navigation > li > ul > li.dropdown:hover > ul {
+     visibility: visible;
+     opacity: 1;
+     transform: translate(0,-5px);
+     z-index: 999;
+}
+ .header-button .juanit-btn{
+     padding: 15px 24px;
+}
+ .header-button .juanit-btn i{
+     font-size: 20px;
+}
+ .site-header .search-btn{
+     margin-right: 15px;
+     font-size: 17px;
+}
+ .site-header .social-icons li > a{
+     height: 50px;
+     line-height: 50px;
+}
+ .ipad-view-search{
+     display: none;
+}
+ .juanit-link li{
+     margin: 0 10px;
+}
+.closepanel, .juanit-mobile-menu-bg, .site-header .righticon {
+    display: none;
+}
+/** sticky-header **/
+ .sticky-header{
+     position: fixed !important;
+     top: 0px;
+     width: 100%;
+     background-color: #fff;
+     z-index: 999;
+     margin: 0;
+     box-shadow: 0 2px 5px rgb(0 0 0 / 8%);
+     transition: all 200ms ease;
+    -moz-transition: all 200ms ease;
+    -webkit-transition: all 200ms ease;
+}
+ .site-header-menu.sticky-header .logo-img.stickylogo{
+     display: inline-block;
+}
+/* Pre Header */
+ .juanit-pre-header-wrapper{
+    height: 50px;
+    line-height: 50px;
+}
+ .list-unstyled i{
+    font-size: 14px;
+    color: #666;
+}
+
+/*----------------------------------------*/
+/* 07 - Bootstrap Overwrite 
+/*----------------------------------------*/
+ .g-lg-4,.gy-lg-4, .g-4, .gy-4 {
+     --bs-gutter-y: 2rem;
+}
+ .g-lg-4,.gx-lg-4, .g-4, .gx-4 {
+     --bs-gutter-x: 2rem;
+}
+ .row>* {
+     padding-right: calc(var(--bs-gutter-x) * .5);
+     padding-left: calc(var(--bs-gutter-x) * .5);
+}
+
+/*----------------------------------------*/
+/* 08 - Swiper 
+/*----------------------------------------*/
+ .swiper-slider{
+     margin-left: auto;
+     margin-right: auto;
+     position: relative;
+     overflow: hidden;
+     z-index: 1;
+}
+ .swiper-pagination-bullet {
+    background-color: var(--juanit-blackish-color);
+    outline: none;
+    height: 8px;
+    width: 8px;
+	opacity: 1;
+    vertical-align: middle;
+	border-radius: 50%;
+	margin: 0 9px !important;
+	display: inline-block;
+}
+ .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal,
+ .swiper-pagination-custom, .swiper-pagination-fraction {
+     bottom: 5px;
+     left: 0px;
+	 display: flex;
+     align-items: center;
+     justify-content: center;
+}
+ .swiper-slider[data-dots="true"] {
+     padding-bottom: 50px;
+}
+ .swiper-pagination-bullet-active{
+	outline: 1px solid var(--juanit-global-color);
+    outline-offset: 4px;
+}
+ .swiper-button-next:after, .swiper-button-prev:after {
+	content: "\e814";
+    font-family: "juaninfotechicon";
+    font-size: 22px;
+	line-height: normal;
+}
+ .swiper-button-prev, .swiper-rtl .swiper-button-next {
+    transform: rotate(180deg);
+	background-color: var(--juanit-secondary-color);
+}
+ .swiper-button-next, .swiper-button-prev{
+	position: absolute;
+	display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid var(--juanit-blackish-color);
+    color: var(--juanit-blackish-color);
+    transition: all 500ms ease;
+}
+ .swiper-button-next{
+	margin-left: 10px;
+}
+ .swiper-button-prev{
+	left: auto;
+ }
+ .swiper-button-prev.swiper-button-disabled{
+	opacity: 1;
+	cursor: pointer;
+	pointer-events: auto;
+ }
+.swiper-button-next:hover, .swiper-button-prev:hover{
+	 color: var(--juanit-white-color);
+     background-color: var(--juanit-blackish-color);
+}
+.swiper-slider.marquee .swiper-slide {
+    display: flex;
+    width: auto!important;
+}
+.swiper-slider.marquee .swiper-wrapper{
+    -webkit-transition-timing-function:linear !important; 
+    -o-transition-timing-function:linear !important; 
+    transition-timing-function:linear !important; 
+}
+/*----------------------------------------*/
+/* 09 - Scroll To Top 
+/*----------------------------------------*/
+.juanit-progress-wrap {
+    position: fixed;
+    right: 50px;
+    bottom: 50px;
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    display: block;
+    border-radius: 50px;
+    box-shadow: inset 0 0 0 2px rgba(0,0,0,.2);
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    -webkit-transition: all .2s linear;
+    transition: all .2s linear;
+}
+.juanit-progress-wrap.active-progress {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.juanit-progress-wrap::before {
+    position: absolute;
+    content: '\e812';
+    font-family: juaninfotechicon;
+    text-align: center;
+    line-height: 46px;
+    font-size: 24px;
+    opacity: 0;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    left: 0;
+    top: 0;
+    height: 46px;
+    width: 46px;
+    cursor: pointer;
+    display: block;
+    z-index: 2;
+    -webkit-transition: all .2s linear;
+    transition: all .2s linear;
+}
+.juanit-progress-wrap svg.juanit-progress-circle path {
+    stroke: var(--juanit-global-color);
+    stroke-width: 4;
+    box-sizing: border-box;
+    -webkit-transition: all .2s linear;
+    transition: all .2s linear;
+	fill: rgba(var(--juanit-global-color-rgb),.2);
+}
+.juanit-progress-wrap::after {
+    position: absolute;
+    content: '\e812';
+    font-family: "juaninfotechicon";
+    text-align: center;
+    line-height: 46px;
+    font-size: 24px;
+    color: var(--juanit-global-color);
+    left: 2px;
+    top: 2px;
+    height: 46px;
+    width: 46px;
+    cursor: pointer;
+    display: block;
+    z-index: 1;
+    -webkit-transition: all .2s linear;
+    transition: all .2s linear;
+}
+
+/*----------------------------------------*/
+/*  10 - Search Box
+/*----------------------------------------*/
+.juanit-search-overlay {
+    position: fixed;
+    top: -500px;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.9);
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -o-transition: .4s;
+    -ms-transition: .4s;
+    transition: .4s;
+}
+.juanit-search-overlay.st-show {
+    opacity: 1;
+    top: 0;
+}
+.juanit-icon-close {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    opacity: 0.8;
+    font-size: 30px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -o-transition: .4s;
+    -ms-transition: .4s;
+    transition: .4s;
+    text-align: center;
+    cursor: pointer;
+    border-color: var(--juanit-white-color);
+    color: var(--juanit-white-color);
+}
+.juanit-icon-close:hover{
+	opacity: 1;
+}
+@keyframes juanit-closer-line-draw {
+	0%,100% {
+		clip-path:inset(-1px 0 -1px 0);
+		-webkit-clip-path:inset(-1px 0 -1px 0);
+	}
+	55% {
+		clip-path:inset(-1px 0 -1px 100%);
+		-webkit-clip-path:inset(-1px 0 -1px 100%);
+	}
+	56% {
+		clip-path:inset(-1px 100% -1px 0);
+		-webkit-clip-path:inset(-1px 100% -1px 0);
+	}
+}
+.juanit-icon-close svg{
+	fill: var(--juanit-white-color);
+}
+.juanit-icon-close svg rect{
+	-webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+.juanit-icon-close:hover svg rect,
+.closepanel:hover svg rect{
+	animation: juanit-closer-line-draw .6s;
+    animation-duration: 0.6s;
+    animation-timing-function: ease;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+    animation-play-state: running;
+    animation-name: juanit-closer-line-draw;
+}
+.juanit-icon-close:hover svg rect:nth-of-type(2),
+.closepanel:hover svg rect:nth-of-type(2){
+	animation-delay: .17s;
+}
+.juanit-search-outer {
+    max-width: 1140px;
+    margin: 0 auto;
+    position: relative;
+	text-align: center;
+    top: 50%;
+    left: 0;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    -moz-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+.juanit-search-overlay .juanit-site-searchform {
+    position: relative;
+}
+.juanit-search-overlay .juanit-site-searchform:before{
+	position: absolute;
+    bottom: 0;
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+    -webkit-transform: scale3d(0, 1, 1);
+    -ms-transform: scale3d(0, 1, 1);
+    transform: scale3d(0, 1, 1);
+    -webkit-transform-origin: left center;
+    -ms-transform-origin: left center;
+    transform-origin: left center;
+    -webkit-animation-delay: 0.8s;
+    -moz-animation-delay: 0.8s;
+    -o-animation-delay: 0.8s;
+    animation-delay: 0.8s;
+}
+.juanit-search-overlay .juanit-site-searchform:after{
+	font-family: "juaninfotechicon";
+    content: '\e80d';
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    color: var(--juanit-white-color);
+    font-size: 25px;
+    line-height: normal;
+}
+.juanit-search-overlay.st-show .juanit-site-searchform:before{
+	-webkit-animation-name: fadeInMove;
+    animation-name: fadeInMove;
+    -webkit-animation-duration: 0.7s;
+    animation-duration: 0.7s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+    visibility: visible;
+}
+@keyframes fadeInMove {
+	0% {
+		opacity: 0;
+		transform: scale3d(0, 1, 1);
+	}
+	10% {
+		opacity: 1;
+		transform: scale3d(0.1, 1, 1);
+	}
+	100% {
+		opacity: 0.14;
+		transform: scale3d(1, 1, 1);
+	}
+}
+.juanit-search-overlay input[type="search"] {
+    height: 65px;
+    line-height: 65px;
+	font-weight: 400;
+    font-size: 28px;
+    background-color: transparent;
+    text-align: left;
+    border: none;
+    border-bottom: 1px solid #ffffff54;
+    padding-left: 0;
+    border-radius: 0;
+	font-family: inherit;
+	color: var(--juanit-white-color);
+}
+.juanit-search-overlay input[type="search"]::placeholder{
+	color: var(--juanit-white-color);
+	opacity: .6;
+}
+.juanit-search-overlay .juanit-site-searchform button {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    top: 0;
+    right: 0;
+    background-color: transparent;
+    text-indent: -9999px;
+	line-height: 58px;
+    font-size: 16px;
+	outline: none;
+	padding: 0;
+    border: none;
+    z-index: 1;
+    color: var(--juanit-white-color);
+}
+

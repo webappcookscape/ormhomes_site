@@ -1,0 +1,206 @@
+/*!
+*	______ _	   _   _
+*	|  ____| |	 | | (_)
+*	| |__  | | __ _| |_ _  ___ ___  _ __
+*	|  __| | |/ _` | __| |/ __/ _ \| '_ \
+*	| |	| | (_| | |_| | (_| (_) | | | |
+*	|_|	|_|\__,_|\__|_|\___\___/|_| |_|
+*
+*		 https://www.flaticon.com
+*/
+
+@font-face {
+	font-family: "flaticon";
+	src: url("../fonts/flaticon8bbf.woff2?553c94bd8a3f0d24e290f55fb5c99649") format("woff2"),
+url("../fonts/flaticon8bbf.woff?553c94bd8a3f0d24e290f55fb5c99649") format("woff"),
+url("../fonts/flaticon8bbf.eot?553c94bd8a3f0d24e290f55fb5c99649#iefix") format("embedded-opentype"),
+url("../fonts/flaticon8bbf.ttf?553c94bd8a3f0d24e290f55fb5c99649") format("truetype"),
+url("../fonts/flaticon8bbf.svg?553c94bd8a3f0d24e290f55fb5c99649#flaticon") format("svg")
+}
+
+i[class^="flaticon-"]:before, i[class*=" juanit-OMR-Homes-icon-"]:before {
+	font-family: flaticon !important;
+	font-style: normal;
+	font-weight: normal !important;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.juanit-OMR-Homes-icon-brickwall:before {
+	content: "\f101";
+}
+.juanit-OMR-Homes-icon-pantone:before {
+	content: "\f102";
+}
+.juanit-OMR-Homes-icon-bathroom:before {
+	content: "\f103";
+}
+.juanit-OMR-Homes-icon-living-room:before {
+	content: "\f104";
+}
+.juanit-OMR-Homes-icon-blueprint:before {
+	content: "\f105";
+}
+.juanit-OMR-Homes-icon-quote-left:before {
+	content: "\f106";
+}
+.juanit-OMR-Homes-icon-cushions:before {
+	content: "\f107";
+}
+.juanit-OMR-Homes-icon-right-quotation-mark:before {
+	content: "\f108";
+}
+.juanit-OMR-Homes-icon-brickwall-1:before {
+	content: "\f109";
+}
+.juanit-OMR-Homes-icon-star:before {
+	content: "\f10a";
+}
+.juanit-OMR-Homes-icon-stairs:before {
+	content: "\f10b";
+}
+.juanit-OMR-Homes-icon-star-1:before {
+	content: "\f10c";
+}
+.juanit-OMR-Homes-icon-armchair:before {
+	content: "\f10d";
+}
+.juanit-OMR-Homes-icon-user:before {
+	content: "\f10e";
+}
+.juanit-OMR-Homes-icon-kitchen:before {
+	content: "\f10f";
+}
+.juanit-OMR-Homes-icon-bathtub:before {
+	content: "\f110";
+}
+.juanit-OMR-Homes-icon-axis:before {
+	content: "\f111";
+}
+.juanit-OMR-Homes-icon-trophy:before {
+	content: "\f112";
+}
+.juanit-OMR-Homes-icon-house:before {
+	content: "\f113";
+}
+.juanit-OMR-Homes-icon-world:before {
+	content: "\f114";
+}
+.juanit-OMR-Homes-icon-3d:before {
+	content: "\f115";
+}
+.juanit-OMR-Homes-icon-portfolio:before {
+	content: "\f116";
+}
+.juanit-OMR-Homes-icon-paint:before {
+	content: "\f117";
+}
+.juanit-OMR-Homes-icon-satisfaction:before {
+	content: "\f118";
+}
+.juanit-OMR-Homes-icon-bed:before {
+	content: "\f119";
+}
+.juanit-OMR-Homes-icon-phone:before {
+	content: "\f11a";
+}
+.juanit-OMR-Homes-icon-blueprint-1:before {
+	content: "\f11b";
+}
+.juanit-OMR-Homes-icon-telephone:before {
+	content: "\f11c";
+}
+.juanit-OMR-Homes-icon-blueprint-2:before {
+	content: "\f11d";
+}
+.juanit-OMR-Homes-icon-map:before {
+	content: "\f11e";
+}
+.juanit-OMR-Homes-icon-placeholder:before {
+	content: "\f11f";
+}
+.juanit-OMR-Homes-icon-message:before {
+	content: "\f120";
+}
+.juanit-OMR-Homes-icon-right:before {
+	content: "\f121";
+}
+.juanit-OMR-Homes-icon-left:before {
+	content: "\f122";
+}
+.juanit-OMR-Homes-icon-up-right-arrow:before {
+	content: "\f123";
+}
+.juanit-OMR-Homes-icon-check-mark:before {
+	content: "\f124";
+}
+.juanit-OMR-Homes-icon-wallet:before {
+	content: "\f125";
+}
+.juanit-OMR-Homes-icon-clock:before {
+	content: "\f126";
+}
+.juanit-OMR-Homes-icon-tick-mark:before {
+	content: "\f127";
+}
+.juanit-OMR-Homes-icon-conversation:before {
+	content: "\f128";
+}
+.juanit-OMR-Homes-icon-hard-hat:before {
+	content: "\f129";
+}
+.juanit-OMR-Homes-icon-tools:before {
+	content: "\f12a";
+}
+.juanit-OMR-Homes-icon-house-design:before {
+	content: "\f12b";
+}
+.juanit-OMR-Homes-icon-drill:before {
+	content: "\f12c";
+}
+.juanit-OMR-Homes-icon-compass:before {
+	content: "\f12d";
+}
+.juanit-OMR-Homes-icon-tape-measure:before {
+	content: "\f12e";
+}
+.juanit-OMR-Homes-icon-eco-home:before {
+	content: "\f12f";
+}
+.juanit-OMR-Homes-icon-plastering:before {
+	content: "\f130";
+}
+.juanit-OMR-Homes-icon-calendar:before {
+	content: "\f131";
+}
+.juanit-OMR-Homes-icon-people:before {
+	content: "\f132";
+}
+.juanit-OMR-Homes-icon-warranty:before {
+	content: "\f133";
+}
+.juanit-OMR-Homes-icon-premium:before {
+	content: "\f134";
+}
+.juanit-OMR-Homes-icon-offer:before {
+	content: "\f135";
+}
+.juanit-OMR-Homes-icon-engineer:before {
+	content: "\f136";
+}
+.juanit-OMR-Homes-icon-award:before {
+	content: "\f137";
+}
+.juanit-OMR-Homes-icon-magnifying-glass:before {
+	content: "\f138";
+}
+.juanit-OMR-Homes-icon-trolley:before {
+	content: "\f139";
+}
+.juanit-OMR-Homes-icon-client:before {
+	content: "\f13a";
+}
+
